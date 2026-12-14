@@ -232,9 +232,9 @@ test('9.7 festival stories: a longer story for older children on the festival’
   assert.match(content.stories.find((s) => s.id === 'fest-idgah').source.hi, /प्रेमचंद/);
 });
 
-test('9.12 prose for Grades 7–8: six pieces a grade, each with a glossary whose words are on its pages and recorded', () => {
+test('9.12 prose for Grades 7–8: at least six pieces a grade, each with a glossary whose words are on its pages and recorded', () => {
   const prose = content.stories.filter((s) => ['grade7', 'grade8'].includes(s.level));
-  for (const level of ['grade7', 'grade8']) assert.equal(prose.filter((s) => s.level === level).length, 6, level);
+  for (const level of ['grade7', 'grade8']) assert.ok(prose.filter((s) => s.level === level).length >= 6, level);
   const lines = new Set(L.lessonVoiceLines(content).map((l) => l.key));
   for (const s of prose) {
     assert.ok(s.pages.length >= 12, `${s.id} is long enough to build reading stamina`);

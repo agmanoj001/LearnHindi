@@ -18694,6 +18694,1945 @@
           "en": "What is there around you that you and your friends could make better together?"
         }
       ]
+    },
+    {
+      "id": "t-lal-gubbara",
+      "level": "toddler",
+      "title": { "hi": "लाल गुब्बारा", "en": "The red balloon" },
+      "cover": "balloon",
+      "pages": [
+        { "word": "balloon", "hi": "मुन्नी का गुब्बारा लाल है।", "en": "Munni's balloon is red.", "act": { "move": "float", "sky": "day" } },
+        { "word": "wind", "hi": "हवा आई, सर्र-सर्र!", "en": "Here comes the wind, whoosh!", "act": { "move": "fly-across", "sky": "sky", "fx": "wind" } },
+        { "word": "tree", "hi": "गुब्बारा पेड़ पर अटक गया।", "en": "The balloon got stuck in the tree.", "act": { "move": "sway", "sky": "field", "fx": "leaves" } },
+        {
+          "word": "father",
+          "hi": "पापा ने गुब्बारा उतारा। हुर्रे!",
+          "en": "Papa got the balloon down. Hooray!",
+          "act": { "move": "jump", "sky": "field", "fx": "confetti", "mood": "happy" }
+        }
+      ],
+      "questions": [
+        { "hi": "गुब्बारा किस रंग का है?", "en": "What colour is the balloon?", "answer": "red", "options": ["red", "blue", "green"] },
+        { "hi": "गुब्बारा कहाँ अटका?", "en": "Where did the balloon get stuck?", "answer": "tree", "options": ["tree", "house", "car"] }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"गुब्बारा … पर अटक गया।\" (पेड़)",
+          "en": "Say this and let your child fill the gap: \"गुब्बारा … पर अटक गया।\" (पेड़)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"मुन्नी का गुब्बारा लाल है।\")",
+          "en": "Ask: what happened first in the story? (\"Munni's balloon is red.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पापा है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the Papa and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "गुब्बारा पेड़ तक कैसे पहुँच गया?", "en": "How did the balloon get into the tree?" },
+        { "type": "you", "hi": "तुम्हें किस रंग का गुब्बारा पसंद है?", "en": "What colour balloon do you like?" }
+      ]
+    },
+    {
+      "id": "t-mendhak",
+      "level": "toddler",
+      "title": { "hi": "मेंढक कूदा", "en": "Jump, frog!" },
+      "cover": "frog",
+      "pages": [
+        { "word": "raincloud", "hi": "बारिश आई, टप-टप-टप।", "en": "Here comes the rain, pitter-patter.", "act": { "move": "float", "sky": "rain", "fx": "rain" } },
+        { "word": "frog", "hi": "मेंढक बोला, टर्र-टर्र!", "en": "The frog said, croak croak!", "act": { "move": "talk", "sky": "rain" } },
+        { "word": "frog", "hi": "मेंढक कूदा, छपाक!", "en": "The frog jumped, splash!", "act": { "move": "jump", "sky": "river", "fx": "splash" } },
+        { "word": "leaf", "hi": "मेंढक पत्ते पर बैठ गया।", "en": "The frog sat on a leaf.", "act": { "move": "float", "sky": "river", "mood": "happy" } }
+      ],
+      "questions": [
+        { "hi": "कौन कूदा?", "en": "Who jumped?", "answer": "frog", "options": ["frog", "cat", "cow"] },
+        { "hi": "मेंढक किस पर बैठा?", "en": "What did the frog sit on?", "answer": "leaf", "options": ["leaf", "chair", "car"] }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"… बोला, टर्र-टर्र!\" (मेंढक)",
+          "en": "Say this and let your child fill the gap: \"… बोला, टर्र-टर्र!\" (मेंढक)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"बारिश आई, टप-टप-टप।\")",
+          "en": "Ask: what happened first in the story? (\"Here comes the rain, pitter-patter.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पत्ता है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the leaf and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "मेंढक बारिश में क्यों ख़ुश था?", "en": "Why was the frog happy in the rain?" },
+        { "type": "you", "hi": "तुमने कभी कोई मेंढक देखा है? वह कहाँ था?", "en": "Have you ever seen a frog? Where was it?" }
+      ]
+    },
+    {
+      "id": "t-gend",
+      "level": "toddler",
+      "title": { "hi": "गेंद कहाँ गई?", "en": "Where did the ball go?" },
+      "cover": "ball",
+      "pages": [
+        { "word": "ball", "hi": "चिंटू की गेंद लुढ़की, गुड़-गुड़।", "en": "Chintu's ball rolled away, roll, roll.", "act": { "move": "roll", "sky": "home" } },
+        { "word": "bed", "hi": "गेंद बिस्तर के नीचे गई।", "en": "The ball went under the bed.", "act": { "move": "peek", "sky": "home" } },
+        { "word": "dog", "hi": "मोती कुत्ता आया, भौं-भौं!", "en": "Moti the dog came, woof woof!", "act": { "move": "enter", "sky": "home", "mood": "happy" } },
+        {
+          "word": "ball",
+          "hi": "मोती गेंद लाया। शाबाश, मोती!",
+          "en": "Moti brought the ball. Well done, Moti!",
+          "act": { "move": "jump", "sky": "home", "fx": "hearts" }
+        }
+      ],
+      "questions": [
+        { "hi": "गेंद कहाँ गई?", "en": "Where did the ball go?", "answer": "bed", "options": ["bed", "tree", "bus"] },
+        { "hi": "गेंद कौन लाया?", "en": "Who brought the ball?", "answer": "dog", "options": ["dog", "cat", "duck"] }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"मोती … आया, भौं-भौं!\" (कुत्ता)",
+          "en": "Say this and let your child fill the gap: \"मोती … आया, भौं-भौं!\" (कुत्ता)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"चिंटू की गेंद लुढ़की, गुड़-गुड़।\")",
+          "en": "Ask: what happened first in the story? (\"Chintu's ball rolled away, roll, roll.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर बिस्तर है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the bed and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "मोती गेंद क्यों ले आया?", "en": "Why did Moti bring the ball back?" },
+        { "type": "you", "hi": "तुम्हें कौन-सा खेल सबसे अच्छा लगता है?", "en": "Which game do you like best?" }
+      ]
+    },
+    {
+      "id": "k5-chhota-badal",
+      "level": "kg",
+      "title": { "hi": "छोटा बादल", "en": "The little cloud" },
+      "cover": "cloud",
+      "pages": [
+        { "word": "cloud", "hi": "आसमान में एक छोटा बादल था।", "en": "There was a little cloud in the sky.", "act": { "move": "float", "sky": "sky" } },
+        {
+          "word": "raincloud",
+          "hi": "बड़े बादल बोले, तुम तो बहुत छोटे हो।",
+          "en": "The big clouds said, you are far too small.",
+          "act": { "move": "talk", "sky": "sky", "mood": "sad" }
+        },
+        {
+          "word": "field",
+          "hi": "नीचे खेत सूखे थे। पौधे प्यासे थे।",
+          "en": "Down below, the fields were dry. The plants were thirsty.",
+          "act": { "move": "sway", "sky": "day" }
+        },
+        { "word": "cloud", "hi": "छोटा बादल बोला, मैं मदद करूँगा!", "en": "The little cloud said, I will help!", "act": { "move": "jump", "sky": "sky" } },
+        {
+          "word": "rain",
+          "hi": "टप-टप-टप! छोटे बादल ने पानी बरसाया।",
+          "en": "Pitter-patter! The little cloud made it rain.",
+          "act": { "move": "float", "sky": "rain", "fx": "rain" }
+        },
+        {
+          "word": "plant",
+          "hi": "पौधे हरे हो गए। किसान मुस्कुराया।",
+          "en": "The plants turned green. The farmer smiled.",
+          "act": { "move": "grow", "sky": "field", "fx": "sparkles", "mood": "happy" }
+        }
+      ],
+      "questions": [
+        { "hi": "सबसे छोटा कौन था?", "en": "Who was the smallest?", "answer": "cloud", "options": ["cloud", "sun", "tree"] },
+        { "hi": "बारिश के बाद कौन हरा हुआ?", "en": "What turned green after the rain?", "answer": "plant", "options": ["plant", "car", "house"] }
+      ],
+      "moral": { "hi": "छोटे भी बड़ी मदद कर सकते हैं।", "en": "Even little ones can help in a big way." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"आसमान में एक छोटा … था।\" (बादल)",
+          "en": "Say this and let your child fill the gap: \"आसमान में एक छोटा … था।\" (बादल)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"आसमान में एक छोटा बादल था।\")",
+          "en": "Ask: what happened first in the story? (\"There was a little cloud in the sky.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर खेत है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the field and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "छोटा बादल मदद क्यों करना चाहता था?", "en": "Why did the little cloud want to help?" },
+        { "type": "you", "hi": "तुमने किसकी मदद की है?", "en": "Who have you helped?" }
+      ]
+    },
+    {
+      "id": "k5-bagh-daant",
+      "level": "kg",
+      "title": { "hi": "बाघ का दाँत", "en": "The tiger's toothache" },
+      "cover": "tiger",
+      "pages": [
+        { "word": "tiger", "hi": "बाघ ने रोज़ मीठे लड्डू खाए।", "en": "Every day the tiger ate sweet laddoos.", "act": { "move": "talk", "sky": "field" } },
+        {
+          "word": "tiger",
+          "hi": "एक दिन बाघ के दाँत में दर्द हुआ। ऊँ-ऊँ!",
+          "en": "One day the tiger got a toothache. Ow, ow!",
+          "act": { "move": "shake", "sky": "field", "mood": "sad" }
+        },
+        {
+          "word": "rabbit",
+          "hi": "खरगोश बोला, चलो, दाँत साफ़ करें!",
+          "en": "The rabbit said, come on, let's clean your teeth!",
+          "act": { "move": "jump", "sky": "field" }
+        },
+        {
+          "word": "toothbrush",
+          "hi": "बाघ ने ब्रश किया, घिस-घिस-घिस।",
+          "en": "The tiger brushed, scrub, scrub, scrub.",
+          "act": { "move": "shake", "sky": "home", "fx": "bubbles" }
+        },
+        {
+          "word": "water",
+          "hi": "फिर पानी से कुल्ला किया, गुड़-गुड़।",
+          "en": "Then he rinsed with water, gargle, gargle.",
+          "act": { "move": "float", "sky": "home", "fx": "splash" }
+        },
+        {
+          "word": "tiger",
+          "hi": "अब बाघ के दाँत चमकते हैं!",
+          "en": "Now the tiger's teeth shine!",
+          "act": { "move": "dance", "sky": "field", "fx": "sparkles", "mood": "happy" }
+        }
+      ],
+      "questions": [
+        { "hi": "बाघ रोज़ क्या खाता था?", "en": "What did the tiger eat every day?", "answer": "laddoo", "options": ["laddoo", "apple", "carrot"] },
+        { "hi": "बाघ ने किससे दाँत साफ़ किए?", "en": "What did the tiger clean his teeth with?", "answer": "toothbrush", "options": ["toothbrush", "spoon", "pen"] }
+      ],
+      "moral": { "hi": "रोज़ सुबह और रात को ब्रश करो।", "en": "Brush every morning and every night." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"… बोला, चलो, दाँत साफ़ करें!\" (खरगोश)",
+          "en": "Say this and let your child fill the gap: \"… बोला, चलो, दाँत साफ़ करें!\" (खरगोश)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"बाघ ने रोज़ मीठे लड्डू खाए।\")",
+          "en": "Ask: what happened first in the story? (\"Every day the tiger ate sweet laddoos.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर ब्रश है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the toothbrush and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "बाघ के दाँत फिर से क्यों चमकने लगे?", "en": "Why did the tiger's teeth start to shine again?" },
+        { "type": "you", "hi": "आज तुमने कब-कब ब्रश किया?", "en": "When did you brush your teeth today?" }
+      ]
+    },
+    {
+      "id": "k5-bhalu-janmdin",
+      "level": "kg",
+      "title": { "hi": "भालू का जन्मदिन", "en": "Bear's birthday" },
+      "cover": "cake",
+      "pages": [
+        {
+          "word": "bear",
+          "hi": "आज भालू का जन्मदिन है!",
+          "en": "Today is Bear's birthday!",
+          "act": { "move": "dance", "sky": "field", "fx": "confetti", "mood": "happy" }
+        },
+        { "word": "balloons", "hi": "बंदर गुब्बारे लाया, रंग-बिरंगे।", "en": "Monkey brought balloons of every colour.", "act": { "move": "float", "sky": "field" } },
+        { "word": "rabbit", "hi": "खरगोश गाजर का केक लाया।", "en": "Rabbit brought a carrot cake.", "act": { "move": "enter", "sky": "field" } },
+        { "word": "cake", "hi": "केक छोटा था, पर दोस्त बहुत थे।", "en": "The cake was small, but there were many friends.", "act": { "move": "peek", "sky": "field" } },
+        { "word": "bear", "hi": "भालू ने केक के छोटे-छोटे टुकड़े किए।", "en": "Bear cut the cake into little pieces.", "act": { "move": "talk", "sky": "field" } },
+        {
+          "word": "bear",
+          "hi": "सबको एक-एक टुकड़ा मिला। हैप्पी बर्थडे, भालू!",
+          "en": "Everyone got a piece. Happy birthday, Bear!",
+          "act": { "move": "jump", "sky": "field", "fx": "hearts", "mood": "happy" }
+        }
+      ],
+      "questions": [
+        { "hi": "किसका जन्मदिन था?", "en": "Whose birthday was it?", "answer": "bear", "options": ["bear", "lion", "duck"] },
+        { "hi": "बंदर क्या लाया?", "en": "What did Monkey bring?", "answer": "balloons", "options": ["balloons", "books", "shoes"] }
+      ],
+      "moral": { "hi": "बाँटकर खाने में ज़्यादा मज़ा है।", "en": "Food tastes better when you share it." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"खरगोश गाजर का … लाया।\" (केक)",
+          "en": "Say this and let your child fill the gap: \"खरगोश गाजर का … लाया।\" (केक)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"आज भालू का जन्मदिन है!\")",
+          "en": "Ask: what happened first in the story? (\"Today is Bear's birthday!\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर गुब्बारे है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the balloons and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "भालू ने केक के छोटे टुकड़े क्यों किए?", "en": "Why did Bear cut the cake into small pieces?" },
+        { "type": "you", "hi": "अपने जन्मदिन पर तुम्हें क्या अच्छा लगता है?", "en": "What do you like on your birthday?" }
+      ]
+    },
+    {
+      "id": "g1-meena-cycle",
+      "level": "grade1",
+      "title": { "hi": "मीना की साइकिल", "en": "Meena's bicycle" },
+      "cover": "bicycle",
+      "pages": [
+        {
+          "word": "girl",
+          "hi": "मीना को नई साइकिल मिली। वह बहुत ख़ुश थी।",
+          "en": "Meena got a new bicycle. She was very happy.",
+          "act": { "move": "jump", "sky": "day", "mood": "happy" }
+        },
+        {
+          "word": "bicycle",
+          "hi": "पहले दिन वह गिर गई। घुटने पर चोट लगी।",
+          "en": "On the first day she fell. She hurt her knee.",
+          "act": { "move": "fall", "sky": "day", "mood": "sad" }
+        },
+        {
+          "word": "father",
+          "hi": "पापा बोले, डरो मत, मैं पीछे से पकड़ूँगा।",
+          "en": "Papa said, don't be scared, I'll hold on from behind.",
+          "act": { "move": "talk", "sky": "day" }
+        },
+        {
+          "word": "bicycle",
+          "hi": "मीना ने पैडल मारे, पहले धीरे-धीरे, फिर तेज़-तेज़।",
+          "en": "Meena pedalled, slowly at first, then faster and faster.",
+          "act": { "move": "drive", "sky": "field" }
+        },
+        { "word": "father", "hi": "पापा ने चुपके से हाथ छोड़ दिया।", "en": "Papa quietly let go.", "act": { "move": "peek", "sky": "field" } },
+        {
+          "word": "girl",
+          "hi": "मीना ख़ुद साइकिल चला रही थी! वाह, मीना!",
+          "en": "Meena was riding on her own! Well done, Meena!",
+          "act": { "move": "dance", "sky": "field", "fx": "confetti", "mood": "happy" }
+        }
+      ],
+      "questions": [
+        { "hi": "मीना को क्या मिला?", "en": "What did Meena get?", "answer": "bicycle", "options": ["bicycle", "car", "kite"] },
+        { "hi": "पीछे से किसने पकड़ा?", "en": "Who held on from behind?", "answer": "father", "options": ["father", "grandmother", "brother"] }
+      ],
+      "moral": { "hi": "गिरकर उठना ही सीखना है।", "en": "Getting up after a fall is how we learn." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"मीना को नई … मिली। वह बहुत ख़ुश थी।\" (साइकिल)",
+          "en": "Say this and let your child fill the gap: \"मीना को नई … मिली। वह बहुत ख़ुश थी।\" (साइकिल)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"मीना को नई साइकिल मिली। वह बहुत ख़ुश थी।\")",
+          "en": "Ask: what happened first in the story? (\"Meena got a new bicycle. She was very happy.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पापा है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the Papa and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "पापा ने चुपके से हाथ क्यों छोड़ा?", "en": "Why did Papa let go quietly?" },
+        { "type": "you", "hi": "तुमने कौन-सी चीज़ गिर-गिरकर सीखी?", "en": "What have you learned by falling and trying again?" }
+      ]
+    },
+    {
+      "id": "g1-hathi-chhata",
+      "level": "grade1",
+      "title": { "hi": "हाथी का छाता", "en": "Elephant's umbrella" },
+      "cover": "umbrella",
+      "pages": [
+        { "word": "elephant", "hi": "हाथी के पास एक बड़ा, रंगीन छाता था।", "en": "Elephant had a big, colourful umbrella.", "act": { "move": "walk", "sky": "day" } },
+        {
+          "word": "raincloud",
+          "hi": "अचानक काले बादल आए। बारिश होने लगी।",
+          "en": "Suddenly dark clouds came. It began to rain.",
+          "act": { "move": "float", "sky": "rain", "fx": "rain" }
+        },
+        {
+          "word": "rabbit",
+          "hi": "खरगोश भीग रहा था। हाथी बोला, आ जाओ!",
+          "en": "Rabbit was getting wet. Elephant said, come in!",
+          "act": { "move": "enter", "sky": "rain", "fx": "rain" }
+        },
+        { "word": "frog", "hi": "फिर मेंढक, चूहा और चिड़िया भी आ गए।", "en": "Then Frog, Mouse and Bird came too.", "act": { "move": "jump", "sky": "rain" } },
+        {
+          "word": "umbrella",
+          "hi": "छाते के नीचे सब सटकर बैठे। कोई नहीं भीगा।",
+          "en": "Everyone squeezed under the umbrella. Nobody got wet.",
+          "act": { "move": "sway", "sky": "rain", "fx": "rain", "mood": "happy" }
+        },
+        {
+          "word": "sun",
+          "hi": "धूप निकली। सबने कहा, धन्यवाद, हाथी!",
+          "en": "The sun came out. Everyone said, thank you, Elephant!",
+          "act": { "move": "grow", "sky": "day", "fx": "hearts", "mood": "happy" }
+        }
+      ],
+      "questions": [
+        { "hi": "छाता किसका था?", "en": "Whose umbrella was it?", "answer": "elephant", "options": ["elephant", "rabbit", "frog"] },
+        { "hi": "सबसे पहले कौन भीग रहा था?", "en": "Who was getting wet first?", "answer": "rabbit", "options": ["rabbit", "dog", "cow"] }
+      ],
+      "moral": { "hi": "बड़ा दिल हो, तो सबके लिए जगह होती है।", "en": "A big heart always has room for everyone." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"हाथी के पास एक बड़ा, रंगीन … था।\" (छाता)",
+          "en": "Say this and let your child fill the gap: \"हाथी के पास एक बड़ा, रंगीन … था।\" (छाता)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"हाथी के पास एक बड़ा, रंगीन छाता था।\")",
+          "en": "Ask: what happened first in the story? (\"Elephant had a big, colourful umbrella.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर मेंढक है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the frog and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "छाते के नीचे कोई क्यों नहीं भीगा?", "en": "Why did nobody get wet under the umbrella?" },
+        { "type": "you", "hi": "तुमने अपनी कौन-सी चीज़ किसी के साथ बाँटी है?", "en": "What have you shared with someone?" }
+      ]
+    },
+    {
+      "id": "g1-gilhari-moongfali",
+      "level": "grade1",
+      "title": { "hi": "गिलहरी की मूँगफली", "en": "Squirrel's peanuts" },
+      "cover": "squirrel",
+      "pages": [
+        { "word": "squirrel", "hi": "चिकी गिलहरी को मूँगफली बहुत पसंद थी।", "en": "Chiki the squirrel loved peanuts.", "act": { "move": "scurry", "sky": "field" } },
+        {
+          "word": "peanut",
+          "hi": "सर्दी आने वाली थी। चिकी ने मूँगफली ज़मीन में छिपाई।",
+          "en": "Winter was coming. Chiki hid peanuts in the ground.",
+          "act": { "move": "peek", "sky": "field", "fx": "leaves" }
+        },
+        {
+          "word": "squirrel",
+          "hi": "सर्दी में चिकी भूल गई कि मूँगफली कहाँ छिपाई।",
+          "en": "In winter, Chiki forgot where she had hidden the peanuts.",
+          "act": { "move": "shake", "sky": "snow", "fx": "snow", "mood": "sad" }
+        },
+        {
+          "word": "plant",
+          "hi": "बसंत आया। ज़मीन से छोटे-छोटे पौधे निकले!",
+          "en": "Spring came. Tiny plants popped up from the ground!",
+          "act": { "move": "grow", "sky": "day", "fx": "sparkles" }
+        },
+        { "word": "seed", "hi": "भूली हुई मूँगफली अब पौधे बन गई थी।", "en": "The forgotten peanuts had turned into plants.", "act": { "move": "grow", "sky": "field" } },
+        {
+          "word": "squirrel",
+          "hi": "गर्मी में ढेर सारी मूँगफली उगी। चिकी हँस पड़ी।",
+          "en": "In summer, lots of peanuts grew. Chiki laughed.",
+          "act": { "move": "dance", "sky": "day", "fx": "confetti", "mood": "happy" }
+        }
+      ],
+      "questions": [
+        { "hi": "चिकी ने ज़मीन में क्या छिपाया?", "en": "What did Chiki hide in the ground?", "answer": "peanut", "options": ["peanut", "apple", "ball"] },
+        { "hi": "छिपी मूँगफली से क्या निकला?", "en": "What came up from the hidden peanuts?", "answer": "plant", "options": ["plant", "fish", "stone"] }
+      ],
+      "moral": { "hi": "भूल से भी कभी-कभी कुछ अच्छा उग आता है।", "en": "Sometimes something good grows even from a mistake." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"सर्दी आने वाली थी। चिकी ने … ज़मीन में छिपाई।\" (मूँगफली)",
+          "en": "Say this and let your child fill the gap: \"सर्दी आने वाली थी। चिकी ने … ज़मीन में छिपाई।\" (मूँगफली)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"चिकी गिलहरी को मूँगफली बहुत पसंद थी।\")",
+          "en": "Ask: what happened first in the story? (\"Chiki the squirrel loved peanuts.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पौधा है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the plant and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "ज़मीन से मूँगफली के पौधे कैसे उग आए?", "en": "How did the peanut plants grow?" },
+        { "type": "you", "hi": "तुमने कभी कोई बीज बोया है? उससे क्या उगा?", "en": "Have you ever planted a seed? What grew?" }
+      ]
+    },
+    {
+      "id": "g2-lomdi-bagula",
+      "level": "grade2",
+      "title": { "hi": "लोमड़ी और बगुला", "en": "The fox and the heron" },
+      "cover": "fox",
+      "pages": [
+        { "word": "fox", "hi": "एक चालाक लोमड़ी ने बगुले को खाने पर बुलाया।", "en": "A sly fox invited a heron to dinner.", "act": { "move": "talk", "sky": "field" } },
+        { "word": "heron", "hi": "बगुला ख़ुश होकर समय पर पहुँच गया।", "en": "The heron happily arrived on time.", "act": { "move": "fly-across", "sky": "field" } },
+        { "word": "kheer", "hi": "लोमड़ी ने पतली थाली में खीर परोसी।", "en": "The fox served kheer in a flat plate.", "act": { "move": "peek", "sky": "home" } },
+        {
+          "word": "heron",
+          "hi": "बगुले की लंबी चोंच से खीर नहीं उठी। वह भूखा रह गया।",
+          "en": "The heron could not pick up the kheer with his long beak. He went home hungry.",
+          "act": { "move": "shake", "sky": "home", "mood": "sad" }
+        },
+        {
+          "word": "heron",
+          "hi": "अगले दिन बगुले ने लोमड़ी को अपने घर बुलाया।",
+          "en": "The next day the heron invited the fox to his home.",
+          "act": { "move": "talk", "sky": "river" }
+        },
+        {
+          "word": "jar",
+          "hi": "बगुले ने लंबे, पतले मर्तबान में खाना रखा।",
+          "en": "The heron put the food in a tall, thin jar.",
+          "act": { "move": "grow", "sky": "river" }
+        },
+        {
+          "word": "fox",
+          "hi": "लोमड़ी का मुँह अंदर नहीं गया। उसे अपनी ग़लती समझ आ गई।",
+          "en": "The fox could not get her mouth inside. She understood her mistake.",
+          "act": { "move": "shake", "sky": "river", "mood": "sad" }
+        }
+      ],
+      "questions": [
+        {
+          "hi": "लोमड़ी ने खीर किसमें परोसी?",
+          "en": "What did the fox serve the kheer in?",
+          "answer": "पतली थाली में",
+          "options": ["पतली थाली में", "लंबे मर्तबान में", "कप में"],
+          "text": true
+        },
+        { "hi": "बगुले ने खाना किसमें रखा?", "en": "What did the heron put the food in?", "answer": "jar", "options": ["jar", "cup", "bucket"] }
+      ],
+      "moral": { "hi": "जैसा बोओ, वैसा काटो।", "en": "As you sow, so shall you reap." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"… ख़ुश होकर समय पर पहुँच गया।\" (बगुला)",
+          "en": "Say this and let your child fill the gap: \"… ख़ुश होकर समय पर पहुँच गया।\" (बगुला)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"एक चालाक लोमड़ी ने बगुले को खाने पर बुलाया।\")",
+          "en": "Ask: what happened first in the story? (\"A sly fox invited a heron to dinner.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर मर्तबान है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the jar and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "बगुले ने खाना मर्तबान में क्यों रखा?", "en": "Why did the heron serve the food in a jar?" },
+        { "type": "you", "hi": "जब कोई तुम्हारे साथ चालाकी करे, तो तुम्हें कैसा लगता है?", "en": "How do you feel when someone plays a trick on you?" }
+      ]
+    },
+    {
+      "id": "g2-do-dost-bhalu",
+      "level": "grade2",
+      "title": { "hi": "दो दोस्त और भालू", "en": "Two friends and a bear" },
+      "cover": "bear",
+      "pages": [
+        {
+          "word": "boy",
+          "hi": "रामू और श्यामू पक्के दोस्त थे। दोनों जंगल से होकर जा रहे थे।",
+          "en": "Ramu and Shyamu were best friends. They were walking through the forest.",
+          "act": { "move": "walk", "sky": "field" }
+        },
+        {
+          "word": "bear",
+          "hi": "अचानक सामने से एक बड़ा भालू आया।",
+          "en": "Suddenly a big bear came towards them.",
+          "act": { "move": "enter-right", "sky": "field", "mood": "scared" }
+        },
+        {
+          "word": "boy",
+          "hi": "श्यामू झट से पेड़ पर चढ़ गया। उसने रामू की परवाह नहीं की।",
+          "en": "Shyamu quickly climbed a tree. He did not care about Ramu.",
+          "act": { "move": "climb", "with": "tree", "sky": "field" }
+        },
+        {
+          "word": "boy",
+          "hi": "रामू को चढ़ना नहीं आता था। वह साँस रोककर ज़मीन पर लेट गया।",
+          "en": "Ramu could not climb. He held his breath and lay on the ground.",
+          "act": { "move": "sleep", "sky": "field" }
+        },
+        {
+          "word": "bear",
+          "hi": "भालू ने उसे सूँघा और चुपचाप चला गया।",
+          "en": "The bear sniffed him and went quietly away.",
+          "act": { "move": "approach", "with": "boy", "sky": "field" }
+        },
+        {
+          "word": "boy",
+          "hi": "श्यामू नीचे उतरा और हँसकर पूछा, भालू ने कान में क्या कहा?",
+          "en": "Shyamu climbed down and asked, laughing, what did the bear whisper in your ear?",
+          "act": { "move": "talk", "sky": "field" }
+        },
+        {
+          "word": "boy",
+          "hi": "रामू बोला, उसने कहा: मुसीबत में छोड़ने वाले से दोस्ती मत करना!",
+          "en": "Ramu said: he told me, never be friends with someone who leaves you in trouble!",
+          "act": { "move": "talk", "sky": "field", "mood": "sad" }
+        }
+      ],
+      "questions": [
+        { "hi": "जंगल में कौन आया?", "en": "Who came in the forest?", "answer": "bear", "options": ["bear", "lion", "elephant"] },
+        { "hi": "श्यामू किस पर चढ़ गया?", "en": "What did Shyamu climb?", "answer": "tree", "options": ["tree", "house", "bus"] }
+      ],
+      "moral": { "hi": "सच्चा दोस्त मुसीबत में साथ देता है।", "en": "A true friend stands by you in trouble." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"अचानक सामने से एक बड़ा … आया।\" (भालू)",
+          "en": "Say this and let your child fill the gap: \"अचानक सामने से एक बड़ा … आया।\" (भालू)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"रामू और श्यामू पक्के दोस्त थे। दोनों जंगल से होकर जा रहे थे।\")",
+          "en": "Ask: what happened first in the story? (\"Ramu and Shyamu were best friends. They were walking through the forest.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर भालू है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the bear and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "रामू ने दोस्ती के बारे में ऐसा क्यों कहा?", "en": "Why did Ramu say that about friendship?" },
+        { "type": "you", "hi": "तुम्हारे सबसे अच्छे दोस्त ने कब तुम्हारी मदद की?", "en": "When did your best friend help you?" }
+      ]
+    },
+    {
+      "id": "g2-cheenti-kaam",
+      "level": "grade2",
+      "title": { "hi": "चींटियाँ मिलकर काम करती हैं", "en": "How ants work together" },
+      "kind": "info",
+      "cover": "ant",
+      "pages": [
+        {
+          "word": "ant",
+          "hi": "चींटी बहुत छोटी होती है, पर बहुत मेहनती होती है।",
+          "en": "An ant is very small, but very hard-working.",
+          "act": { "move": "scurry", "sky": "field" }
+        },
+        {
+          "word": "ant",
+          "hi": "चींटियाँ ज़मीन के नीचे घर बनाती हैं। उसमें बहुत सारे कमरे होते हैं।",
+          "en": "Ants build their homes under the ground, with lots of rooms.",
+          "act": { "move": "peek", "sky": "field" }
+        },
+        {
+          "word": "grain",
+          "hi": "कोई चींटी खाना ढूँढ ले, तो रास्ते पर अपनी ख़ास गंध छोड़ती है।",
+          "en": "When an ant finds food, it leaves a special smell along the path.",
+          "act": { "move": "walk", "sky": "field" }
+        },
+        {
+          "word": "ant",
+          "hi": "बाक़ी चींटियाँ वह गंध सूँघकर पीछे-पीछे चली आती हैं।",
+          "en": "The other ants smell the trail and follow it.",
+          "act": { "move": "enter", "sky": "field" }
+        },
+        {
+          "word": "grain",
+          "hi": "चींटी अपने वज़न से कई गुना भारी चीज़ उठा लेती है।",
+          "en": "An ant can lift things many times heavier than itself.",
+          "act": { "move": "lift", "sky": "field" }
+        },
+        {
+          "word": "leaf",
+          "hi": "टुकड़ा बड़ा हो, तो कई चींटियाँ मिलकर उसे घर ले जाती हैं।",
+          "en": "If a piece is big, many ants carry it home together.",
+          "act": { "move": "walk", "sky": "field", "fx": "leaves" }
+        },
+        {
+          "word": "ant",
+          "hi": "बहुत-सी चींटियाँ सर्दी के लिए दाने पहले से जमा कर लेती हैं।",
+          "en": "Many ants store up grains for the winter.",
+          "act": { "move": "sleep", "sky": "snow", "fx": "snow" }
+        }
+      ],
+      "questions": [
+        {
+          "hi": "चींटियाँ घर कहाँ बनाती हैं?",
+          "en": "Where do ants build their homes?",
+          "answer": "ज़मीन के नीचे",
+          "options": ["ज़मीन के नीचे", "पेड़ के ऊपर", "पानी में"],
+          "text": true
+        },
+        {
+          "hi": "बाक़ी चींटियाँ खाने तक कैसे पहुँचती हैं?",
+          "en": "How do the other ants find the food?",
+          "answer": "गंध सूँघकर",
+          "options": ["गंध सूँघकर", "नक़्शा देखकर", "आवाज़ सुनकर"],
+          "text": true
+        }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"… बहुत छोटी होती है, पर बहुत मेहनती होती है।\" (चींटी)",
+          "en": "Say this and let your child fill the gap: \"… बहुत छोटी होती है, पर बहुत मेहनती होती है।\" (चींटी)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"चींटी बहुत छोटी होती है, पर बहुत मेहनती होती है।\")",
+          "en": "Ask: what happened first in the story? (\"An ant is very small, but very hard-working.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पत्ता है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the leaf and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "चींटियाँ बड़े टुकड़े को मिलकर क्यों उठाती हैं?", "en": "Why do ants lift a big piece together?" },
+        { "type": "you", "hi": "घर में तुम्हें किसके साथ मिलकर काम करना अच्छा लगता है?", "en": "Who do you like working together with at home?" }
+      ]
+    },
+    {
+      "id": "g3-chidiya-samudra",
+      "level": "grade3",
+      "title": { "hi": "चिड़िया और समुद्र", "en": "The little bird and the sea" },
+      "cover": "bird",
+      "pages": [
+        {
+          "word": "bird",
+          "hi": "समुद्र के किनारे एक छोटी चिड़िया ने रेत पर अपने अंडे दिए।",
+          "en": "On the seashore, a little bird laid her eggs in the sand.",
+          "act": { "move": "fly-across", "sky": "sea" }
+        },
+        {
+          "word": "sea",
+          "hi": "रात को ऊँची लहरें आईं और अंडे बहाकर ले गईं।",
+          "en": "At night, high waves came and washed the eggs away.",
+          "act": { "move": "sway", "sky": "night" }
+        },
+        { "word": "bird", "hi": "चिड़िया बोली, मैं समुद्र को सुखा दूँगी और अपने अंडे वापस लूँगी!", "en": "The bird said, I will dry up the sea and get my eggs back!" },
+        {
+          "word": "bird",
+          "hi": "वह चोंच में पानी भरकर बार-बार रेत पर डालने लगी।",
+          "en": "Again and again, she filled her beak with sea water and poured it on the sand.",
+          "act": { "move": "fly-up", "sky": "day" }
+        },
+        { "word": "crow", "hi": "उसे देखकर कौआ, कबूतर और मोर भी मदद करने आ गए।", "en": "Seeing her, the crow, the dove and the peacock came to help too." },
+        { "word": "sea", "hi": "इतनी चिड़ियों की हिम्मत देखकर समुद्र घबरा गया।", "en": "Seeing so many brave birds, the sea grew worried." },
+        {
+          "word": "bird",
+          "hi": "समुद्र ने अंडे वापस किनारे पर रख दिए। चिड़िया ख़ुशी से चहचहाई।",
+          "en": "The sea put the eggs back on the shore. The bird chirped with joy.",
+          "act": { "move": "float", "sky": "dawn", "fx": "glow" }
+        }
+      ],
+      "questions": [
+        {
+          "hi": "लहरें क्या बहा ले गईं?",
+          "en": "What did the waves wash away?",
+          "answer": "चिड़िया के अंडे",
+          "options": ["चिड़िया के अंडे", "रेत का घर", "मछलियाँ"],
+          "text": true
+        },
+        {
+          "hi": "चिड़िया की मदद को कौन-कौन आया?",
+          "en": "Who came to help the bird?",
+          "answer": "कौआ, कबूतर और मोर",
+          "options": ["कौआ, कबूतर और मोर", "शेर और हाथी", "मछलियाँ"],
+          "text": true
+        },
+        {
+          "hi": "समुद्र क्यों घबरा गया?",
+          "en": "Why did the sea get worried?",
+          "answer": "चिड़ियों की हिम्मत देखकर",
+          "options": ["चिड़ियों की हिम्मत देखकर", "बारिश देखकर", "तूफ़ान से"],
+          "text": true
+        }
+      ],
+      "moral": { "hi": "हिम्मत और साथ हो, तो बड़ी मुश्किल भी हार जाती है।", "en": "With courage and friends, even a huge problem gives way." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"इतनी चिड़ियों की हिम्मत देखकर … घबरा गया।\" (समुद्र)",
+          "en": "Say this and let your child fill the gap: \"इतनी चिड़ियों की हिम्मत देखकर … घबरा गया।\" (समुद्र)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"समुद्र के किनारे एक छोटी चिड़िया ने रेत पर अपने अंडे दिए।\")",
+          "en": "Ask: what happened first in the story? (\"On the seashore, a little bird laid her eggs in the sand.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर कौआ है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the crow and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "चिड़िया ने हार क्यों नहीं मानी?", "en": "Why didn't the little bird give up?" },
+        {
+          "type": "you",
+          "hi": "कोई मुश्किल काम, जो तुमने हार माने बिना पूरा किया, उसके बारे में बताओ।",
+          "en": "Tell me about a hard job you finished without giving up."
+        }
+      ]
+    },
+    {
+      "id": "g3-purani-cycle",
+      "level": "grade3",
+      "title": { "hi": "दादाजी की पुरानी साइकिल", "en": "Grandpa's old bicycle" },
+      "cover": "bicycle",
+      "pages": [
+        {
+          "word": "grandfather",
+          "hi": "दादाजी के आँगन में एक पुरानी, जंग लगी साइकिल पड़ी रहती थी।",
+          "en": "In Grandpa's courtyard lay an old, rusty bicycle.",
+          "act": { "move": "peek", "sky": "day" }
+        },
+        { "word": "girl", "hi": "गर्मी की छुट्टियों में पीहू ने कहा, दादाजी, इसे ठीक करें?", "en": "In the summer holidays Peehu said, Grandpa, shall we fix it?" },
+        { "word": "wheel", "hi": "पहिए में हवा नहीं थी और चेन ढीली थी।", "en": "The tyre had no air and the chain was loose.", "act": { "move": "sway", "sky": "day" } },
+        {
+          "word": "grandfather",
+          "hi": "दादाजी ने पंप से हवा भरना सिखाया। पीहू ने चेन में तेल डाला।",
+          "en": "Grandpa showed her how to pump air into the tyre. Peehu oiled the chain."
+        },
+        { "word": "bell", "hi": "पड़ोस का कबीर एक नई घंटी और नई सीट ले आया।", "en": "Kabir from next door brought a new bell and a new seat." },
+        {
+          "word": "bicycle",
+          "hi": "तीनों ने मिलकर साइकिल को चमका दिया। वह नई जैसी लगने लगी।",
+          "en": "Together the three of them polished the bicycle. It looked like new.",
+          "act": { "move": "grow", "sky": "day", "fx": "glow" }
+        },
+        {
+          "word": "grandfather",
+          "hi": "दादाजी ने पहली सवारी की और बोले, पुरानी चीज़ें भी प्यार से फिर जी उठती हैं!",
+          "en": "Grandpa took the first ride and said, old things come alive again with a little love!",
+          "act": { "move": "enter", "sky": "field" }
+        }
+      ],
+      "questions": [
+        { "hi": "साइकिल किसकी थी?", "en": "Whose bicycle was it?", "answer": "grandfather", "options": ["grandfather", "girl", "king"] },
+        {
+          "hi": "कबीर क्या लाया?",
+          "en": "What did Kabir bring?",
+          "answer": "नई घंटी और नई सीट",
+          "options": ["नई घंटी और नई सीट", "नया पहिया", "पेंट का डिब्बा"],
+          "text": true
+        }
+      ],
+      "moral": { "hi": "चीज़ फेंकने से पहले सोचो, शायद उसे ठीक किया जा सकता है।", "en": "Before you throw something away, think: maybe it can be fixed." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"तीनों ने मिलकर … को चमका दिया। वह नई जैसी लगने लगी।\" (साइकिल)",
+          "en": "Say this and let your child fill the gap: \"तीनों ने मिलकर … को चमका दिया। वह नई जैसी लगने लगी।\" (साइकिल)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"दादाजी के आँगन में एक पुरानी, जंग लगी साइकिल पड़ी रहती थी।\")",
+          "en": "Ask: what happened first in the story? (\"In Grandpa's courtyard lay an old, rusty bicycle.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर घंटी है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the bell and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "दादाजी ने ऐसा क्यों कहा कि पुरानी चीज़ें फिर जी उठती हैं?", "en": "Why did Grandpa say old things come alive again?" },
+        {
+          "type": "you",
+          "hi": "तुम्हारी कोई पुरानी चीज़, जो तुम्हें अब भी प्यारी है, उसके बारे में बताओ।",
+          "en": "Tell me about an old thing of yours that you still love."
+        }
+      ]
+    },
+    {
+      "id": "g3-samudra-khara",
+      "level": "grade3",
+      "title": { "hi": "समुद्र का पानी खारा क्यों है?", "en": "Why is the sea salty?" },
+      "kind": "info",
+      "cover": "sea",
+      "pages": [
+        {
+          "word": "sea",
+          "hi": "नदी का पानी मीठा होता है, तो समुद्र का पानी खारा क्यों होता है?",
+          "en": "River water is fresh, so why is sea water salty?",
+          "act": { "move": "sway", "sky": "sea" }
+        },
+        {
+          "word": "rain",
+          "hi": "बारिश का पानी पहाड़ों और चट्टानों पर गिरता है।",
+          "en": "Rain falls on mountains and rocks.",
+          "act": { "move": "float", "sky": "rain", "fx": "rain" }
+        },
+        {
+          "word": "stone",
+          "hi": "चट्टानों में थोड़ा-थोड़ा नमक होता है। पानी उसे घोलकर अपने साथ ले जाता है।",
+          "en": "Rocks hold tiny amounts of salt. The water dissolves it and carries it along."
+        },
+        {
+          "word": "river",
+          "hi": "नदियाँ यह थोड़ा-सा नमक बहाकर समुद्र तक पहुँचा देती हैं।",
+          "en": "Rivers carry this little bit of salt all the way to the sea.",
+          "act": { "move": "float", "sky": "river" }
+        },
+        { "word": "sun", "hi": "सूरज की गरमी से समुद्र का पानी भाप बनकर उड़ जाता है।", "en": "The sun's heat turns sea water into vapour, which rises into the air." },
+        {
+          "word": "salt",
+          "hi": "पानी उड़ जाता है, पर नमक वहीं रह जाता है। करोड़ों सालों से ऐसा हो रहा है।",
+          "en": "The water rises away, but the salt stays behind. This has gone on for millions of years."
+        },
+        {
+          "word": "salt",
+          "hi": "इसीलिए समुद्र के पानी से नमक बनता है। गुजरात में लोग इसे धूप में सुखाकर नमक निकालते हैं।",
+          "en": "That is why salt can be made from sea water. In Gujarat, people dry it in the sun to collect salt.",
+          "act": { "move": "peek", "sky": "day", "fx": "glow" }
+        }
+      ],
+      "questions": [
+        {
+          "hi": "समुद्र में नमक कहाँ से आता है?",
+          "en": "Where does the salt in the sea come from?",
+          "answer": "चट्टानों से, नदियों के रास्ते",
+          "options": ["चट्टानों से, नदियों के रास्ते", "बादलों से", "मछलियों से"],
+          "text": true
+        },
+        { "hi": "भाप बनकर क्या उड़ जाता है?", "en": "What rises away as vapour?", "answer": "पानी", "options": ["पानी", "नमक", "रेत"], "text": true }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"नदियाँ यह थोड़ा-सा … बहाकर समुद्र तक पहुँचा देती हैं।\" (नमक)",
+          "en": "Say this and let your child fill the gap: \"नदियाँ यह थोड़ा-सा … बहाकर समुद्र तक पहुँचा देती हैं।\" (नमक)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"नदी का पानी मीठा होता है, तो समुद्र का पानी खारा क्यों होता है?\")",
+          "en": "Ask: what happened first in the story? (\"River water is fresh, so why is sea water salty?\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर सूरज है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the sun and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "नमक समुद्र में ही क्यों रह जाता है?", "en": "Why does the salt stay in the sea?" },
+        { "type": "you", "hi": "घर में नमक किन-किन चीज़ों में पड़ता है? तीन चीज़ें बताओ।", "en": "Name three foods at home that have salt in them." }
+      ]
+    },
+    {
+      "id": "g4-kuen-ki-shaadi",
+      "level": "grade4",
+      "title": { "hi": "कुएँ की शादी", "en": "The well's wedding" },
+      "cover": "well",
+      "pages": [
+        {
+          "word": "king",
+          "hi": "एक बार बादशाह अकबर को मज़ाक सूझा। उन्होंने एक गाँव को फ़रमान भेजा।",
+          "en": "Once Emperor Akbar felt like playing a joke. He sent an order to a village.",
+          "act": { "move": "talk", "sky": "day" }
+        },
+        {
+          "word": "well",
+          "hi": "फ़रमान में लिखा था, शाही कुएँ की शादी है, अपने गाँव का कुआँ बारात में भेजो!",
+          "en": "The order said: the royal well is getting married, send your village's well to the wedding!"
+        },
+        {
+          "word": "farmer",
+          "hi": "गाँव वाले परेशान हो गए। भला कुआँ कैसे चल सकता है?",
+          "en": "The villagers were worried. How can a well walk?",
+          "act": { "move": "talk", "sky": "field" }
+        },
+        {
+          "word": "comic-birbal",
+          "hi": "गाँव के मुखिया सलाह लेने बीरबल के पास पहुँचे। बीरबल मुस्कुराए।",
+          "en": "The village headman went to Birbal for advice. Birbal smiled."
+        },
+        {
+          "word": "comic-birbal",
+          "hi": "बीरबल ने जवाब लिखवाया: हमारे गाँव के कुएँ बड़े शर्मीले हैं, अकेले कहीं नहीं जाते।",
+          "en": "Birbal had a reply written: the wells of our village are very shy, they don't go anywhere alone."
+        },
+        {
+          "word": "well",
+          "hi": "आप अपना शाही कुआँ उन्हें लेने भेज दीजिए, तो वे ख़ुशी से साथ चले आएँगे!",
+          "en": "Please send your royal well to fetch them, and they will happily come along!"
+        },
+        {
+          "word": "king",
+          "hi": "जवाब पढ़कर अकबर ठहाका मारकर हँसे और गाँव को इनाम भेजा।",
+          "en": "Reading the reply, Akbar roared with laughter and sent the village a reward.",
+          "act": { "move": "grow", "sky": "day", "fx": "glow" }
+        }
+      ],
+      "questions": [
+        { "hi": "अकबर ने गाँव से क्या भेजने को कहा?", "en": "What did Akbar ask the village to send?", "answer": "well", "options": ["well", "horse", "crown"] },
+        {
+          "hi": "बीरबल के जवाब में कुओं को कैसा बताया गया?",
+          "en": "In Birbal's reply, what were the wells said to be?",
+          "answer": "शर्मीले",
+          "options": ["शर्मीले", "बीमार", "बहुत भारी"],
+          "text": true
+        },
+        {
+          "hi": "आख़िर में अकबर ने क्या किया?",
+          "en": "What did Akbar do in the end?",
+          "answer": "हँसकर गाँव को इनाम भेजा",
+          "options": ["हँसकर गाँव को इनाम भेजा", "गाँव पर जुर्माना लगाया", "कुआँ मँगवा लिया"],
+          "text": true
+        }
+      ],
+      "moral": { "hi": "कभी-कभी समझदारी भरा मज़ाक ही मुश्किल का सबसे अच्छा जवाब होता है।", "en": "Sometimes a clever joke is the best answer to a hard problem." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"फ़रमान में लिखा था, शाही कुएँ की शादी है, अपने गाँव का … बारात में भेजो!\" (कुआँ)",
+          "en": "Say this and let your child fill the gap: \"फ़रमान में लिखा था, शाही कुएँ की शादी है, अपने गाँव का … बारात में भेजो!\" (कुआँ)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"एक बार बादशाह अकबर को मज़ाक सूझा। उन्होंने एक गाँव को फ़रमान भेजा।\")",
+          "en": "Ask: what happened first in the story? (\"Once Emperor Akbar felt like playing a joke. He sent an order to a village.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर बीरबल है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the Birbal and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "बीरबल ने कुओं को शर्मीला क्यों बताया?", "en": "Why did Birbal say the wells were shy?" },
+        { "type": "you", "hi": "किसी ने कभी तुमसे कोई अजीब बात कही हो, तो तुमने कैसे जवाब दिया?", "en": "If someone ever asked you something silly, how did you answer?" }
+      ]
+    },
+    {
+      "id": "g4-chipko",
+      "level": "grade4",
+      "title": { "hi": "पेड़ों से लिपटी औरतें: गौरा देवी", "en": "Hugging the trees: Gaura Devi" },
+      "kind": "true",
+      "cover": "tree",
+      "pages": [
+        {
+          "word": "mountain",
+          "hi": "उत्तराखंड के पहाड़ों में रैणी नाम का एक गाँव है। गाँव के चारों ओर घने जंगल हैं।",
+          "en": "In the mountains of Uttarakhand there is a village called Reni, surrounded by thick forests.",
+          "act": { "move": "sway", "sky": "day", "fx": "leaves" }
+        },
+        {
+          "word": "tree",
+          "hi": "इन्हीं जंगलों से गाँव वालों को लकड़ी, घास, पानी और जड़ी-बूटियाँ मिलती थीं।",
+          "en": "From these forests the villagers got wood, grass, water and herbs."
+        },
+        {
+          "word": "axe",
+          "hi": "सन 1974 में ठेकेदार के आदमी हाथों में कुल्हाड़ी लेकर पेड़ काटने आए। उस दिन गाँव के आदमी बाहर गए हुए थे।",
+          "en": "In 1974, a contractor's men came with axes to cut down the trees. That day the village men were away."
+        },
+        {
+          "word": "grandmother",
+          "hi": "गौरा देवी ने गाँव की औरतों को बुलाया। सब जंगल की ओर चल पड़ीं।",
+          "en": "Gaura Devi called the women of the village. They all set off towards the forest.",
+          "act": { "move": "walk", "sky": "day" }
+        },
+        {
+          "word": "tree",
+          "hi": "औरतों ने पेड़ों को गले लगा लिया और कहा, पहले हमें काटो, फिर पेड़ों को!",
+          "en": "The women hugged the trees and said: cut us first, then the trees!"
+        },
+        {
+          "word": "tree",
+          "hi": "वे पेड़ों के पास डटी रहीं और पीछे नहीं हटीं। आख़िर ठेकेदार के आदमी लौट गए।",
+          "en": "They stood their ground by the trees and would not move. In the end, the contractor's men went back."
+        },
+        {
+          "word": "tree",
+          "hi": "यह चिपको आंदोलन की सबसे मशहूर घटना बन गई। बाद में सरकार ने वहाँ के जंगल काटने पर रोक लगा दी।",
+          "en": "It became the best-known moment of the Chipko movement. Later, the government stopped the felling of those forests.",
+          "act": { "move": "grow", "sky": "dawn", "fx": "leaves" }
+        }
+      ],
+      "questions": [
+        {
+          "hi": "रैणी गाँव किस राज्य में है?",
+          "en": "Which state is Reni village in?",
+          "answer": "उत्तराखंड",
+          "options": ["उत्तराखंड", "केरल", "राजस्थान"],
+          "text": true
+        },
+        {
+          "hi": "औरतों ने पेड़ों को कैसे बचाया?",
+          "en": "How did the women save the trees?",
+          "answer": "पेड़ों को गले लगाकर",
+          "options": ["पेड़ों को गले लगाकर", "पुलिस बुलाकर", "पेड़ों को रंगकर"],
+          "text": true
+        },
+        { "hi": "आदमी पेड़ काटने क्या लेकर आए थे?", "en": "What did the men bring to cut the trees?", "answer": "axe", "options": ["axe", "net", "bucket"] }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"सन 1974 में ठेकेदार के आदमी हाथों में … लेकर पेड़ काटने आए। उस दिन गाँव के आदमी बाहर गए हुए थे।\" (कुल्हाड़ी)",
+          "en": "Say this and let your child fill the gap: \"सन 1974 में ठेकेदार के आदमी हाथों में … लेकर पेड़ काटने आए। उस दिन गाँव के आदमी बाहर गए हुए थे।\" (कुल्हाड़ी)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"उत्तराखंड के पहाड़ों में रैणी नाम का एक गाँव है। गाँव के चारों ओर घने जंगल हैं।\")",
+          "en": "Ask: what happened first in the story? (\"In the mountains of Uttarakhand there is a village called Reni, surrounded by thick forests.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पहाड़ है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the mountains and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "गौरा देवी और गाँव की औरतें जंगल को क्यों बचाना चाहती थीं?", "en": "Why did Gaura Devi and the women want to save the forest?" },
+        {
+          "type": "you",
+          "hi": "तुम्हारे आसपास कोई पेड़ है, जो तुम्हें बहुत प्यारा है? उसके बारे में बताओ।",
+          "en": "Is there a tree near you that you love? Tell me about it."
+        }
+      ]
+    },
+    {
+      "id": "g4-gehun-roti",
+      "level": "grade4",
+      "title": { "hi": "खेत से थाली तक: रोटी", "en": "From field to plate: a roti" },
+      "kind": "info",
+      "cover": "roti",
+      "pages": [
+        {
+          "word": "field",
+          "hi": "रोटी गेहूँ के आटे से बनती है। गेहूँ खेत में उगता है।",
+          "en": "A roti is made from wheat flour. Wheat grows in the fields.",
+          "act": { "move": "sway", "sky": "field" }
+        },
+        {
+          "word": "farmer",
+          "hi": "सर्दियों की शुरुआत में किसान खेत जोतकर गेहूँ के बीज बोते हैं।",
+          "en": "At the start of winter, farmers plough the fields and sow wheat seeds."
+        },
+        {
+          "word": "seed",
+          "hi": "बीज से हरे पौधे निकलते हैं। धीरे-धीरे उन पर गेहूँ की बालियाँ आती हैं।",
+          "en": "Green shoots come up from the seeds. Slowly, ears of wheat grow on them.",
+          "act": { "move": "grow", "sky": "day" }
+        },
+        {
+          "word": "sun",
+          "hi": "मार्च-अप्रैल तक धूप में बालियाँ सुनहरी हो जाती हैं। तब फ़सल कटती है।",
+          "en": "By March and April, the ears turn golden in the sun. Then the crop is harvested."
+        },
+        {
+          "word": "grain",
+          "hi": "मशीन बालियों से दाने अलग करती है। इन दानों को चक्की में पीसकर आटा बनता है।",
+          "en": "A machine separates the grains from the ears. The grains are ground in a mill to make flour."
+        },
+        {
+          "word": "grandmother",
+          "hi": "घर में आटा गूँधकर लोइयाँ बनती हैं। उन्हें बेलकर तवे पर रोटी सेंकी जाती है।",
+          "en": "At home, the flour is kneaded into balls of dough. They are rolled out and cooked on a griddle.",
+          "act": { "move": "talk", "sky": "home" }
+        },
+        {
+          "word": "roti",
+          "hi": "अगली बार रोटी खाओ, तो किसान, चक्की वाले और रसोई में पकाने वाले को याद करना!",
+          "en": "Next time you eat a roti, remember the farmer, the miller and the cook!",
+          "act": { "move": "grow", "sky": "home", "fx": "glow" }
+        }
+      ],
+      "questions": [
+        { "hi": "रोटी किस अनाज से बनती है?", "en": "Which grain is roti made from?", "answer": "गेहूँ", "options": ["गेहूँ", "चावल", "मक्का"], "text": true },
+        {
+          "hi": "गेहूँ के दानों को पीसकर क्या बनता है?",
+          "en": "What is made by grinding wheat grains?",
+          "answer": "आटा",
+          "options": ["आटा", "दूध", "चीनी"],
+          "text": true
+        },
+        {
+          "hi": "गेहूँ की बालियाँ कब सुनहरी होती हैं?",
+          "en": "When do the ears of wheat turn golden?",
+          "answer": "मार्च-अप्रैल में",
+          "options": ["मार्च-अप्रैल में", "जुलाई में", "अक्टूबर में"],
+          "text": true
+        }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"… गेहूँ के आटे से बनती है। गेहूँ खेत में उगता है।\" (रोटी)",
+          "en": "Say this and let your child fill the gap: \"… गेहूँ के आटे से बनती है। गेहूँ खेत में उगता है।\" (रोटी)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"रोटी गेहूँ के आटे से बनती है। गेहूँ खेत में उगता है।\")",
+          "en": "Ask: what happened first in the story? (\"A roti is made from wheat flour. Wheat grows in the fields.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर किसान है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the farmer and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "रोटी खाते समय किसान को याद क्यों करना चाहिए?", "en": "Why should we remember the farmer when we eat a roti?" },
+        { "type": "you", "hi": "तुम्हें किस चीज़ के साथ रोटी सबसे अच्छी लगती है?", "en": "What do you like eating your roti with?" }
+      ]
+    },
+    {
+      "id": "g7-pehli-kamai",
+      "level": "grade7",
+      "title": { "hi": "पहली कमाई", "en": "First earnings" },
+      "source": { "hi": "इस ऐप के लिए लिखी गई कहानी", "en": "A story written for this app" },
+      "cover": "tea",
+      "pages": [
+        {
+          "word": "tea",
+          "hi": "गर्मी की छुट्टियों में आरव अपने नाना के कस्बे गया। नाना स्टेशन के पास चाय की एक छोटी-सी दुकान चलाते थे, जहाँ सुबह पाँच बजे से भट्ठी सुलग जाती थी।",
+          "en": "In the summer holidays, Aarav went to his grandfather's small town. Nana ran a little tea stall near the station, where the stove was lit by five in the morning."
+        },
+        {
+          "word": "grandfather",
+          "hi": "नाना तड़के उठकर अदरक कूटते, दूध उबालते और हर आने-जाने वाले से हालचाल पूछते। लगता था, आधा कस्बा उन्हें नाम से जानता है।",
+          "en": "Nana rose at dawn to crush ginger and boil milk, asking after everyone who passed. It seemed half the town knew him by name."
+        },
+        {
+          "word": "grandfather",
+          "hi": "पहले दिन आरव ने नाक-भौं सिकोड़ी। उसे लगा कि कुल्हड़ धोना और ग्राहकों को चाय पकड़ाना उसके लायक़ काम नहीं है।",
+          "en": "On the first day Aarav turned up his nose. He felt that washing clay cups and handing tea to customers was beneath him."
+        },
+        {
+          "word": "cup",
+          "hi": "नाना ने इस पर कुछ नहीं कहा। बस इतना बोले, 'काम छोटा या बड़ा नहीं होता, बेटा। उसे करने का ढंग छोटा या बड़ा होता है।'",
+          "en": "Nana said nothing about it. He only said, 'No work is small or big, son. Only the way you do it is.'"
+        },
+        {
+          "word": "train",
+          "hi": "धीरे-धीरे आरव को इस भीड़-भाड़ में मज़ा आने लगा। हर ट्रेन के आने पर स्टेशन जाग उठता, और दुकान पर रौनक़ लौट आती।",
+          "en": "Slowly Aarav began to enjoy the bustle. Each time a train came in, the station woke up, and the stall came alive."
+        },
+        {
+          "word": "clock",
+          "hi": "उसने हिसाब रखना सीखा, गरम चाय को बिना छलकाए पहुँचाना सीखा, और नियमित ग्राहकों के नाम याद कर लिए।",
+          "en": "He learned to keep accounts, to carry hot tea without spilling it, and he remembered the names of the regular customers."
+        },
+        {
+          "word": "newspaper",
+          "hi": "रोज़ सुबह एक मास्टर जी अख़बार लेकर आते और कहते, 'आरव बेटा, एक कड़क चाय!' आरव को उनकी पसंद याद हो गई थी: कम चीनी, ज़्यादा अदरक।",
+          "en": "Every morning a schoolteacher came with his newspaper and said, 'Aarav, one strong tea!' Aarav knew just how he liked it: less sugar, more ginger."
+        },
+        {
+          "word": "coins",
+          "hi": "एक दोपहर एक बुज़ुर्ग यात्री जल्दी में थे। उन्होंने सौ का नोट दिया और बाक़ी पैसे लिए बिना ट्रेन में चढ़ गए।",
+          "en": "One afternoon an elderly traveller was in a hurry. He paid with a hundred-rupee note and boarded the train without taking his change."
+        },
+        {
+          "word": "coins",
+          "hi": "आरव के हाथ में अस्सी रुपये थे। पल भर को उसके मन में आया कि इनसे तो नई गेंद आ जाएगी।",
+          "en": "Aarav was holding eighty rupees. For a moment he thought they would buy him a new ball."
+        },
+        {
+          "word": "train",
+          "hi": "फिर वह दौड़ा, डिब्बे-डिब्बे झाँकता हुआ। ट्रेन चलने ही वाली थी कि एक खिड़की पर वही चेहरा दिखा। आरव ने पैसे उनके हाथ में थमा दिए।",
+          "en": "Then he ran, peering into coach after coach. Just as the train was about to leave, he saw the same face at a window and pressed the money into his hand."
+        },
+        {
+          "word": "grandfather",
+          "hi": "छुट्टियाँ ख़त्म होने पर नाना ने उसे पचास रुपये दिए। 'यह तुम्हारी महीने भर की मेहनत की कमाई है,' उन्होंने कहा।",
+          "en": "When the holidays ended, Nana gave him fifty rupees. 'These are your earnings for a month of hard work,' he said."
+        },
+        {
+          "word": "coins",
+          "hi": "आरव ने वे पचास रुपये बहुत दिनों तक ख़र्च नहीं किए। उसे लगता था कि ईमानदारी और मेहनत से कमाए पैसों का स्वाद ही अलग होता है।",
+          "en": "Aarav did not spend those fifty rupees for a long time. He felt that money earned honestly, through hard work, had a taste all its own."
+        }
+      ],
+      "words": [
+        { "hi": "सुलग", "mean": "धीरे-धीरे जलना शुरू होना", "en": "to catch fire slowly" },
+        { "hi": "नाक-भौं", "mean": "नाक-भौं सिकोड़ना: नापसंद जताना", "en": "to turn up your nose" },
+        { "hi": "कुल्हड़", "mean": "मिट्टी का छोटा प्याला", "en": "clay cup" },
+        { "hi": "रौनक़", "mean": "चहल-पहल, शोभा", "en": "liveliness" },
+        { "hi": "हिसाब", "mean": "पैसों का लेखा-जोखा", "en": "accounts" },
+        { "hi": "नियमित", "mean": "रोज़ आने वाले, तय", "en": "regular" },
+        { "hi": "बुज़ुर्ग", "mean": "बड़ी उम्र के व्यक्ति", "en": "elderly" }
+      ],
+      "questions": [
+        {
+          "hi": "नाना की दुकान कहाँ थी?",
+          "en": "Where was Nana's stall?",
+          "answer": "स्टेशन के पास",
+          "options": ["स्टेशन के पास", "स्कूल के पास", "बाज़ार में"],
+          "text": true
+        },
+        {
+          "hi": "बुज़ुर्ग यात्री क्या भूल गए?",
+          "en": "What did the elderly traveller forget?",
+          "answer": "बाक़ी पैसे लेना",
+          "options": ["बाक़ी पैसे लेना", "अपना थैला", "चाय पीना"],
+          "text": true
+        },
+        {
+          "hi": "मास्टर जी को कैसी चाय पसंद थी?",
+          "en": "How did the schoolteacher like his tea?",
+          "answer": "कम चीनी, ज़्यादा अदरक",
+          "options": ["कम चीनी, ज़्यादा अदरक", "बिना दूध की", "बहुत मीठी"],
+          "text": true
+        },
+        {
+          "hi": "आरव ने पचास रुपये जल्दी ख़र्च क्यों नहीं किए?",
+          "en": "Why didn't Aarav spend the fifty rupees quickly?",
+          "answer": "वह मेहनत और ईमानदारी की कमाई थी",
+          "options": ["वह मेहनत और ईमानदारी की कमाई थी", "दुकानें बंद थीं", "नाना ने मना किया था"],
+          "text": true
+        }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"गर्मी की छुट्टियों में आरव अपने नाना के कस्बे गया। नाना स्टेशन के पास … की एक छोटी-सी दुकान चलाते थे, जहाँ सुबह पाँच बजे से भट्ठी सुलग जाती थी।\" (चाय)",
+          "en": "Say this and let your child fill the gap: \"गर्मी की छुट्टियों में आरव अपने नाना के कस्बे गया। नाना स्टेशन के पास … की एक छोटी-सी दुकान चलाते थे, जहाँ सुबह पाँच बजे से भट्ठी सुलग जाती थी।\" (चाय)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"गर्मी की छुट्टियों में आरव अपने नाना के कस्बे गया। नाना स्टेशन के पास चाय की एक छोटी-सी दुकान चलाते थे, जहाँ सुबह पाँच बजे से भट्ठी सुलग जाती थी।\")",
+          "en": "Ask: what happened first in the story? (\"In the summer holidays, Aarav went to his grandfather's small town. Nana ran a little tea stall near the station, where the stove was lit by five in the morning.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर रेलगाड़ी है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the train and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "नाना ने यह क्यों कहा कि काम छोटा या बड़ा नहीं होता?", "en": "Why did Nana say that no work is small or big?" },
+        {
+          "type": "you",
+          "hi": "तुमने अपनी मेहनत से कभी कुछ कमाया या पाया है? उसके बारे में बताओ।",
+          "en": "Have you ever earned or won something through your own hard work? Tell me about it."
+        }
+      ]
+    },
+    {
+      "id": "g7-rail-khidki",
+      "level": "grade7",
+      "title": { "hi": "रेल की खिड़की से", "en": "From the train window" },
+      "kind": "diary",
+      "cover": "train",
+      "pages": [
+        {
+          "word": "train",
+          "hi": "सोमवार, 12 मई। आज हम दिल्ली से कोच्चि के लिए रेल में बैठे। पापा ने बताया कि यह सफ़र लगभग पचास घंटे का है। मैंने तय किया है कि खिड़की से जो दिखेगा, सब इस डायरी में लिखूँगी।",
+          "en": "Monday, 12 May. Today we boarded a train from Delhi to Kochi. Papa says the journey takes about fifty hours. I have decided to write down in this diary everything I see from the window."
+        },
+        {
+          "word": "field",
+          "hi": "दिल्ली छूटते ही गेहूँ के कटे हुए खेत दिखने लगे, सुनहरे और सपाट। दोपहर में बीहड़ आए, मिट्टी के ऊँचे-नीचे टीले, मानो किसी ने ज़मीन को मरोड़ दिया हो।",
+          "en": "As soon as we left Delhi, harvested wheat fields appeared, golden and flat. In the afternoon came the ravines, mounds of earth rising and falling, as if someone had twisted the land."
+        },
+        {
+          "word": "roti",
+          "hi": "दोपहर को मम्मी ने घर से लाए आलू के पराठे निकाले। सामने वाली सीट पर बैठी आंटी ने बदले में अपने ढोकले बाँटे। सफ़र में दोस्ती कितनी जल्दी हो जाती है!",
+          "en": "At lunch Mummy took out the potato parathas we had brought from home. The aunty in the seat opposite shared her dhoklas in return. How quickly friends are made on a journey!"
+        },
+        {
+          "word": "tea",
+          "hi": "हर स्टेशन पर एक नई आवाज़: 'चाय-चाय, गरम चाय!' मम्मी ने कहा कि हर इलाक़े की चाय का स्वाद थोड़ा अलग होता है। मुझे तो अदरक वाली सबसे अच्छी लगी।",
+          "en": "A new voice at every station: 'Chai, chai, hot chai!' Mummy said the tea tastes a little different in every region. I liked the ginger one best."
+        },
+        {
+          "word": "night",
+          "hi": "रात को ट्रेन मध्य प्रदेश के जंगलों से गुज़री। खिड़की के बाहर घुप अँधेरा था और ऊपर अनगिनत तारे। मैं देर तक जागती रही।",
+          "en": "At night the train passed through the forests of Madhya Pradesh. Outside the window it was pitch dark, with countless stars above. I stayed awake for a long time."
+        },
+        {
+          "word": "bed",
+          "hi": "बर्थ पर लेटे-लेटे मैं पहियों की खट-खट, खट-खट सुनती रही। ऐसा लगा, जैसे ट्रेन कोई लोरी गा रही हो।",
+          "en": "Lying on my berth, I listened to the wheels: clickety-clack, clickety-clack. It felt as if the train were singing a lullaby."
+        },
+        {
+          "word": "cotton",
+          "hi": "मंगलवार, 13 मई। सुबह महाराष्ट्र में काली मिट्टी के खेत दिखे। पापा ने बताया कि यह मिट्टी कपास के लिए बहुत अच्छी होती है।",
+          "en": "Tuesday, 13 May. In the morning, in Maharashtra, we saw fields of black soil. Papa told me this soil is very good for cotton."
+        },
+        {
+          "word": "bridge",
+          "hi": "दोपहर में कोंकण रेलवे शुरू हुई। ट्रेन एक के बाद एक सुरंगों में घुसती, और बाहर निकलते ही नीचे गहरी घाटी और नदी दिखती। एक पुल इतना ऊँचा था कि मेरा दिल धक से रह गया।",
+          "en": "In the afternoon the Konkan Railway began. The train went into tunnel after tunnel, and each time it came out, there was a deep valley and a river below. One bridge was so high that my heart skipped a beat."
+        },
+        {
+          "word": "sea",
+          "hi": "शाम को दाईं ओर अचानक समुद्र चमका। डूबता सूरज पानी को नारंगी कर रहा था। डिब्बे के सारे बच्चे खिड़कियों से चिपक गए।",
+          "en": "In the evening the sea suddenly flashed into view on the right. The setting sun was turning the water orange. All the children in the coach were glued to the windows."
+        },
+        {
+          "word": "lighthouse",
+          "hi": "रात को दूर किनारे पर एक प्रकाश स्तंभ की रोशनी घूमती दिखी, मानो समुद्र में जहाज़ों को रास्ता दिखा रही हो।",
+          "en": "At night, far away on the coast, I saw the beam of a lighthouse sweeping round, as if showing the ships their way across the sea."
+        },
+        {
+          "word": "tree",
+          "hi": "बुधवार, 14 मई। केरल में हर तरफ़ नारियल के पेड़ हैं और पानी की नहरें। यहाँ लोग मलयालम बोलते हैं, पर टिकट चेकर अंकल ने मुझसे हिंदी में बात की और हँसकर बोले, 'स्वागत है!'",
+          "en": "Wednesday, 14 May. In Kerala there are coconut palms everywhere, and canals of water. People here speak Malayalam, but the ticket checker spoke to me in Hindi and said with a smile, 'Welcome!'"
+        },
+        {
+          "word": "diary",
+          "hi": "पचास घंटों में मैंने चार भाषाएँ सुनीं, छह तरह की चाय पी और न जाने कितने रंगों की मिट्टी देखी। सोचती हूँ, एक ही देश में कितने देश बसते हैं!",
+          "en": "In fifty hours I heard four languages, drank six kinds of tea and saw soil of more colours than I can count. I wonder how many countries live inside one country!"
+        }
+      ],
+      "words": [
+        { "hi": "सपाट", "mean": "एकदम समतल", "en": "flat" },
+        { "hi": "बीहड़", "mean": "ऊबड़-खाबड़, कटी-फटी ज़मीन और टीले", "en": "ravines" },
+        { "hi": "इलाक़े", "mean": "क्षेत्र, हिस्सा", "en": "region" },
+        { "hi": "अनगिनत", "mean": "जिन्हें गिना न जा सके", "en": "countless" },
+        { "hi": "सुरंगों", "mean": "पहाड़ के अंदर से बने रास्ते", "en": "tunnels" },
+        { "hi": "घाटी", "mean": "दो पहाड़ों के बीच की नीची जगह", "en": "valley" },
+        { "hi": "नहरें", "mean": "पानी के लिए बनाए गए लंबे रास्ते", "en": "canals" }
+      ],
+      "questions": [
+        {
+          "hi": "लेखिका का सफ़र कहाँ से कहाँ तक था?",
+          "en": "Where was the writer travelling from and to?",
+          "answer": "दिल्ली से कोच्चि",
+          "options": ["दिल्ली से कोच्चि", "मुंबई से गोवा", "कोलकाता से चेन्नई"],
+          "text": true
+        },
+        {
+          "hi": "काली मिट्टी किस फ़सल के लिए अच्छी होती है?",
+          "en": "Which crop is black soil good for?",
+          "answer": "कपास",
+          "options": ["कपास", "चाय", "नारियल"],
+          "text": true
+        },
+        { "hi": "सामने वाली आंटी ने क्या बाँटा?", "en": "What did the aunty opposite share?", "answer": "ढोकले", "options": ["ढोकले", "समोसे", "लड्डू"], "text": true },
+        {
+          "hi": "कोंकण रेलवे पर ट्रेन बार-बार किसमें घुसती थी?",
+          "en": "What did the train keep entering on the Konkan Railway?",
+          "answer": "सुरंगों में",
+          "options": ["सुरंगों में", "स्टेशनों में", "बादलों में"],
+          "text": true
+        }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"सोमवार, 12 मई। आज हम दिल्ली से कोच्चि के लिए रेल में बैठे। पापा ने बताया कि यह सफ़र लगभग पचास घंटे का है। मैंने तय किया है कि खिड़की से जो दिखेगा, सब इस … में लिखूँगी।\" (डायरी)",
+          "en": "Say this and let your child fill the gap: \"सोमवार, 12 मई। आज हम दिल्ली से कोच्चि के लिए रेल में बैठे। पापा ने बताया कि यह सफ़र लगभग पचास घंटे का है। मैंने तय किया है कि खिड़की से जो दिखेगा, सब इस … में लिखूँगी।\" (डायरी)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"सोमवार, 12 मई। आज हम दिल्ली से कोच्चि के लिए रेल में बैठे। पापा ने बताया कि यह सफ़र लगभग पचास घंटे का है। मैंने तय किया है कि खिड़की से जो दिखेगा, सब इस डायरी में लिखूँगी।\")",
+          "en": "Ask: what happened first in the story? (\"Monday, 12 May. Today we boarded a train from Delhi to Kochi. Papa says the journey takes about fifty hours. I have decided to write down in this diary everything I see from the window.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पुल है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the bridge and ask: what is happening here?"
+        },
+        {
+          "type": "why",
+          "hi": "लेखिका को ऐसा क्यों लगा कि एक देश में कितने देश बसते हैं?",
+          "en": "Why did the writer feel that many countries live inside one country?"
+        },
+        {
+          "type": "you",
+          "hi": "तुमने कोई लंबा सफ़र किया हो, तो रास्ते में सबसे अच्छा क्या लगा?",
+          "en": "If you have been on a long journey, what did you like best along the way?"
+        }
+      ]
+    },
+    {
+      "id": "g7-baadh-ke-baad",
+      "level": "grade7",
+      "title": { "hi": "बाढ़ के बाद", "en": "After the flood" },
+      "source": { "hi": "इस ऐप के लिए लिखी गई कहानी", "en": "A story written for this app" },
+      "cover": "books",
+      "pages": [
+        {
+          "word": "river",
+          "hi": "उस साल बरसात में कोसी नदी उफन गई। तीन दिन में गाँव की गलियाँ, खेत और स्कूल, सब पानी में डूब गए।",
+          "en": "That year, in the monsoon, the Kosi river overflowed. In three days the lanes, the fields and the school of the village were all under water."
+        },
+        {
+          "word": "house",
+          "hi": "चौदह साल की सलमा का परिवार कुछ दिन ऊँचे बाँध पर तिरपाल डालकर रहा। जब पानी उतरा, तो घरों की दीवारों पर कीचड़ की एक लंबी लकीर बची थी।",
+          "en": "Fourteen-year-old Salma's family lived on the high embankment under a tarpaulin for a few days. When the water went down, a long line of mud was left on the walls of the houses."
+        },
+        {
+          "word": "school",
+          "hi": "स्कूल खुला, पर किताबें गल चुकी थीं। छोटे बच्चे सारा दिन इधर-उधर भटकते रहते, क्योंकि उनके पास करने को कुछ नहीं था।",
+          "en": "The school reopened, but the books had rotted. The little children wandered about all day, because they had nothing to do."
+        },
+        {
+          "word": "girl",
+          "hi": "सलमा को याद था कि बचपन में उसकी अम्मी रात को उसे कहानियाँ सुनाती थीं। उन्हीं कहानियों से उसे पढ़ने का शौक़ लगा था।",
+          "en": "Salma remembered how, when she was little, her Ammi told her stories at night. It was those stories that gave her a love of reading."
+        },
+        {
+          "word": "book",
+          "hi": "सलमा के पास उसकी दो पुरानी कहानी की किताबें बची थीं, जो उसने ऊपर ताक पर रखी थीं। उसने सोचा, क्यों न इन्हीं से शुरुआत करूँ?",
+          "en": "Salma still had two old storybooks, which she had kept on a high shelf. She thought, why not start with these?"
+        },
+        {
+          "word": "tree",
+          "hi": "अगली शाम उसने पीपल के पेड़ के नीचे दरी बिछाई और छह बच्चों को कहानी सुनाई। अगले दिन बारह बच्चे आए।",
+          "en": "The next evening she spread a mat under the peepal tree and read a story to six children. The next day, twelve came."
+        },
+        {
+          "word": "books",
+          "hi": "धीरे-धीरे गाँव वाले भी जुड़ने लगे। किसी ने पुरानी पत्रिकाएँ दीं, किसी ने अख़बार, और शहर में रहने वाले मास्टर जी ने एक बोरी भरकर किताबें भेजीं।",
+          "en": "Slowly the villagers joined in. Someone gave old magazines, someone newspapers, and the schoolteacher who lived in the city sent a whole sack of books."
+        },
+        {
+          "word": "star",
+          "hi": "सलमा ने हर किताब पर नंबर लिखा और एक कॉपी में दर्ज किया कि कौन-सी किताब कौन ले गया। किताब समय पर लौटाने वाले को एक तारा मिलता।",
+          "en": "Salma numbered every book and wrote down in a notebook who had borrowed which one. Whoever returned a book on time got a star."
+        },
+        {
+          "word": "box",
+          "hi": "बढ़ई चाचा ने टूटे दरवाज़ों की लकड़ी से एक अलमारी बना दी। उस पर सलमा ने बड़े अक्षरों में लिखा: 'पीपल पुस्तकालय'।",
+          "en": "The carpenter, Chacha, made a cupboard from the wood of broken doors. On it Salma wrote in big letters: 'Peepal Library'."
+        },
+        {
+          "word": "girl",
+          "hi": "बच्चे अब रोज़ आते। जो पढ़ सकते थे, वे छोटों को पढ़कर सुनाते। जिन्हें पढ़ना नहीं आता था, उन्होंने अक्षर पहचानने शुरू कर दिए।",
+          "en": "Now the children came every day. Those who could read read aloud to the little ones. Those who couldn't began to recognise letters."
+        },
+        {
+          "word": "bell",
+          "hi": "शाम को छह बजे घंटी बजती, और पीपल के नीचे आधे घंटे की 'कहानी सभा' जमती। कभी सलमा पढ़ती, कभी कोई बच्चा।",
+          "en": "At six in the evening a bell rang, and a half-hour 'story meeting' gathered under the peepal tree. Sometimes Salma read, sometimes one of the children."
+        },
+        {
+          "word": "books",
+          "hi": "बाढ़ ने गाँव से बहुत कुछ छीन लिया था, पर उसने सलमा को यह भी सिखाया कि उम्मीद की शुरुआत कभी-कभी सिर्फ़ दो किताबों से हो जाती है।",
+          "en": "The flood had taken a great deal from the village, but it also taught Salma that hope can sometimes begin with just two books."
+        }
+      ],
+      "words": [
+        { "hi": "उफन", "mean": "उबलकर किनारों से बाहर आ जाना", "en": "to overflow" },
+        { "hi": "बाँध", "mean": "पानी रोकने के लिए बनी ऊँची मेड़", "en": "embankment" },
+        { "hi": "तिरपाल", "mean": "मोटा, पानी रोकने वाला कपड़ा", "en": "tarpaulin" },
+        { "hi": "ताक", "mean": "दीवार में बना छोटा आला", "en": "shelf, niche" },
+        { "hi": "दरी", "mean": "मोटी सूती चटाई", "en": "cotton rug" },
+        { "hi": "पत्रिकाएँ", "mean": "हफ़्ते या महीने में छपने वाली किताबें", "en": "magazines" },
+        { "hi": "बढ़ई", "mean": "लकड़ी का काम करने वाला", "en": "carpenter" }
+      ],
+      "questions": [
+        { "hi": "गाँव में बाढ़ किस नदी से आई?", "en": "Which river flooded the village?", "answer": "कोसी", "options": ["कोसी", "गंगा", "यमुना"], "text": true },
+        {
+          "hi": "सलमा ने बच्चों को कहानी कहाँ सुनाई?",
+          "en": "Where did Salma read stories to the children?",
+          "answer": "पीपल के पेड़ के नीचे",
+          "options": ["पीपल के पेड़ के नीचे", "स्कूल की छत पर", "बाँध पर"],
+          "text": true
+        },
+        {
+          "hi": "किताब समय पर लौटाने वाले को क्या मिलता था?",
+          "en": "What did a child get for returning a book on time?",
+          "answer": "एक तारा",
+          "options": ["एक तारा", "एक रुपया", "एक टॉफ़ी"],
+          "text": true
+        },
+        {
+          "hi": "अलमारी किस चीज़ से बनी?",
+          "en": "What was the cupboard made from?",
+          "answer": "टूटे दरवाज़ों की लकड़ी से",
+          "options": ["टूटे दरवाज़ों की लकड़ी से", "नई लकड़ी से", "लोहे से"],
+          "text": true
+        }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"अगली शाम उसने पीपल के … के नीचे दरी बिछाई और छह बच्चों को कहानी सुनाई। अगले दिन बारह बच्चे आए।\" (पेड़)",
+          "en": "Say this and let your child fill the gap: \"अगली शाम उसने पीपल के … के नीचे दरी बिछाई और छह बच्चों को कहानी सुनाई। अगले दिन बारह बच्चे आए।\" (पेड़)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"उस साल बरसात में कोसी नदी उफन गई। तीन दिन में गाँव की गलियाँ, खेत और स्कूल, सब पानी में डूब गए।\")",
+          "en": "Ask: what happened first in the story? (\"That year, in the monsoon, the Kosi river overflowed. In three days the lanes, the fields and the school of the village were all under water.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर किताबें है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the books and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "सलमा ने बच्चों के लिए पुस्तकालय क्यों शुरू किया?", "en": "Why did Salma start a library for the children?" },
+        {
+          "type": "you",
+          "hi": "अगर सिर्फ़ दो किताबें रखनी हों, तो तुम्हारी पसंद की दो किताबें कौन-सी होंगी?",
+          "en": "If you could keep only two books, which two would they be?"
+        }
+      ]
+    },
+    {
+      "id": "g8-andher-nagri",
+      "level": "grade8",
+      "title": { "hi": "अंधेर नगरी चौपट राजा", "en": "The city of darkness and its foolish king" },
+      "source": {
+        "hi": "भारतेंदु हरिश्चंद्र के नाटक \"अंधेर नगरी\" (1881) और उससे पुरानी लोककथा से, छोटी करके",
+        "en": "Retold from Bharatendu Harishchandra’s play \"Andher Nagri\" (1881) and the older folk tale"
+      },
+      "cover": "crown",
+      "pages": [
+        {
+          "word": "sage",
+          "hi": "एक गुरु जी अपने दो चेलों, नारायण दास और गोवर्धन दास, के साथ घूमते-घूमते एक अनोखे नगर में पहुँचे।",
+          "en": "A guru, wandering with his two disciples, Narayan Das and Govardhan Das, arrived at a strange city."
+        },
+        {
+          "word": "fair",
+          "hi": "बाज़ार में हर चीज़ एक ही दाम पर बिक रही थी। सब्ज़ी वाला पुकार रहा था, 'टके सेर भाजी!' और हलवाई, 'टके सेर खाजा!'",
+          "en": "In the market everything sold at one price. The vegetable seller called out, 'A ser of greens for a taka!' and the sweet seller, 'A ser of khaja for a taka!'"
+        },
+        {
+          "word": "laddoo",
+          "hi": "गोवर्धन दास की आँखें चमक उठीं। इतनी सस्ती मिठाई और कहाँ मिलेगी! वह रोज़ भर-पेट मिठाई खाने लगा और ख़ूब मोटा हो गया।",
+          "en": "Govardhan Das’s eyes lit up. Where else would he find sweets so cheap! He began eating his fill every day and grew very fat."
+        },
+        {
+          "word": "sage",
+          "hi": "गुरु जी ने चेताया, 'जिस नगर में अच्छे-बुरे का एक ही मोल हो, वहाँ रहना ठीक नहीं।' पर गोवर्धन दास नहीं माना, और गुरु जी नारायण दास को लेकर चले गए।",
+          "en": "The guru warned, 'A city where good and bad cost the same is no place to stay.' But Govardhan Das would not listen, and the guru left with Narayan Das."
+        },
+        {
+          "word": "goat",
+          "hi": "एक दिन एक दीवार गिर गई और उसके नीचे दबकर एक बकरी मर गई। उसका मालिक न्याय माँगने राजा के दरबार पहुँचा।",
+          "en": "One day a wall collapsed and a goat was crushed under it. Its owner went to the king's court to ask for justice."
+        },
+        {
+          "word": "throne",
+          "hi": "राजा ने दीवार के मालिक को बुलाया। उसने कारीगर पर दोष डाला, कारीगर ने चूने वाले पर, और चूने वाले ने भिश्ती पर, जिसने चूने में ज़्यादा पानी डाला था।",
+          "en": "The king summoned the wall's owner, who blamed the mason. The mason blamed the lime-maker, and the lime-maker blamed the water-carrier, who had put too much water in the lime."
+        },
+        {
+          "word": "king",
+          "hi": "ऐसे ही दोष आगे बढ़ता गया, और आख़िर में कोतवाल फँस गया। राजा ने हुक्म दिया, 'इसे फाँसी दो!'",
+          "en": "So the blame was passed along until, in the end, the city's police chief was caught. The king ordered, 'Hang him!'"
+        },
+        {
+          "word": "king",
+          "hi": "पर फाँसी का फंदा कोतवाल की गर्दन के लिए बहुत बड़ा निकला। राजा बोला, 'तो किसी मोटी गर्दन वाले को ढूँढो!'",
+          "en": "But the noose was too big for the police chief's neck. The king said, 'Then find someone with a fat neck!'"
+        },
+        {
+          "word": "laddoo",
+          "hi": "सिपाहियों को बाज़ार में सबसे मोटा आदमी दिखा: गोवर्धन दास! उसे पकड़ लिया गया। तब उसे गुरु जी की बात याद आई, और उसने मन ही मन उन्हें पुकारा।",
+          "en": "The soldiers spotted the fattest man in the market: Govardhan Das! He was seized. Then he remembered his guru’s words and called out to him in his heart."
+        },
+        {
+          "word": "sage",
+          "hi": "गुरु जी पहुँचे और ज़ोर से बोले, 'आज का मुहूर्त बड़ा शुभ है। जो इस घड़ी फाँसी चढ़ेगा, वह सीधा स्वर्ग जाएगा!' यह सुनते ही मंत्री, कोतवाल और ख़ुद राजा आपस में झगड़ने लगे कि पहले कौन चढ़ेगा।",
+          "en": "The guru arrived and said loudly, 'This is a most auspicious hour. Whoever is hanged now will go straight to heaven!' At once the minister, the police chief and the king himself began quarrelling over who would go first."
+        },
+        {
+          "word": "crown",
+          "hi": "मूर्ख राजा ने हुक्म चलाया, 'राजा होने के नाते पहला हक़ मेरा है!' और उस हल्ले के बीच गुरु जी गोवर्धन दास को लेकर चुपचाप उस नगरी से निकल गए।",
+          "en": "The foolish king commanded, 'As king, the first right is mine!' And in all that commotion, the guru quietly led Govardhan Das out of the city."
+        },
+        {
+          "word": "king",
+          "hi": "तभी से यह कहावत चल पड़ी: 'अंधेर नगरी, चौपट राजा; टके सेर भाजी, टके सेर खाजा।' यानी जहाँ राज करने वाला बिना सोचे फ़ैसले करे, वहाँ कोई सुरक्षित नहीं।",
+          "en": "Since then the saying has gone around: 'City of darkness, foolish king; a taka a ser for greens, a taka a ser for sweets.' It means that where rulers decide without thinking, nobody is safe."
+        }
+      ],
+      "words": [
+        { "hi": "टके", "mean": "पुराने समय का एक छोटा सिक्का", "en": "an old small coin" },
+        { "hi": "सेर", "mean": "वज़न की एक पुरानी नाप, लगभग एक किलो", "en": "an old weight, about a kilo" },
+        { "hi": "खाजा", "mean": "एक कुरकुरी मिठाई", "en": "a crisp sweet" },
+        { "hi": "चेताया", "mean": "सावधान किया", "en": "warned" },
+        { "hi": "न्याय", "mean": "इंसाफ़", "en": "justice" },
+        { "hi": "भिश्ती", "mean": "मशक में पानी भरकर लाने वाला", "en": "water-carrier" },
+        { "hi": "कोतवाल", "mean": "शहर का पुलिस अधिकारी", "en": "city police chief" },
+        { "hi": "मुहूर्त", "mean": "कोई काम करने का शुभ समय", "en": "auspicious hour" },
+        { "hi": "चौपट", "mean": "पूरी तरह बिगड़ा हुआ", "en": "ruined" }
+      ],
+      "questions": [
+        {
+          "hi": "बाज़ार में हर चीज़ किस दाम पर बिकती थी?",
+          "en": "At what price was everything sold in the market?",
+          "answer": "टके सेर",
+          "options": ["टके सेर", "रुपये किलो", "मुफ़्त"],
+          "text": true
+        },
+        {
+          "hi": "गोवर्धन दास नगर में क्यों रुक गया?",
+          "en": "Why did Govardhan Das stay in the city?",
+          "answer": "सस्ती मिठाई के लालच में",
+          "options": ["सस्ती मिठाई के लालच में", "राजा के कहने पर", "बीमार होने के कारण"],
+          "text": true
+        },
+        {
+          "hi": "गोवर्धन दास को फाँसी के लिए क्यों पकड़ा गया?",
+          "en": "Why was Govardhan Das seized for the noose?",
+          "answer": "फंदा उसकी मोटी गर्दन में ठीक बैठता था",
+          "options": ["फंदा उसकी मोटी गर्दन में ठीक बैठता था", "उसने बकरी मारी थी", "उसने दीवार गिराई थी"],
+          "text": true
+        },
+        {
+          "hi": "गुरु जी ने चेले को कैसे बचाया?",
+          "en": "How did the guru save his disciple?",
+          "answer": "शुभ मुहूर्त में स्वर्ग जाने की बात कहकर",
+          "options": ["शुभ मुहूर्त में स्वर्ग जाने की बात कहकर", "राजा को पैसे देकर", "सिपाहियों से लड़कर"],
+          "text": true
+        }
+      ],
+      "moral": { "hi": "जहाँ समझदारी न हो, वहाँ सस्ती चीज़ भी महँगी पड़ती है।", "en": "Where there is no good sense, even cheap things cost dearly." },
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"एक दिन एक दीवार गिर गई और उसके नीचे दबकर एक … मर गई। उसका मालिक न्याय माँगने राजा के दरबार पहुँचा।\" (बकरी)",
+          "en": "Say this and let your child fill the gap: \"एक दिन एक दीवार गिर गई और उसके नीचे दबकर एक … मर गई। उसका मालिक न्याय माँगने राजा के दरबार पहुँचा।\" (बकरी)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"एक गुरु जी अपने दो चेलों, नारायण दास और गोवर्धन दास, के साथ घूमते-घूमते एक अनोखे नगर में पहुँचे।\")",
+          "en": "Ask: what happened first in the story? (\"A guru, wandering with his two disciples, Narayan Das and Govardhan Das, arrived at a strange city.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर मुकुट है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the crown and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "गुरु जी ने ऐसे नगर में न रहने की सलाह क्यों दी?", "en": "Why did the guru advise against staying in such a city?" },
+        { "type": "you", "hi": "कभी तुम्हें बिना ग़लती के डाँट पड़ी हो, तो कैसा लगा?", "en": "Have you ever been scolded for something you did not do? How did it feel?" }
+      ]
+    },
+    {
+      "id": "g8-pariksha-patra",
+      "level": "grade8",
+      "title": { "hi": "परीक्षा से पहले: दीदी का पत्र", "en": "Before the exams: a letter from Didi" },
+      "kind": "letter",
+      "cover": "envelope",
+      "pages": [
+        {
+          "word": "envelope",
+          "hi": "पुणे, 2 फ़रवरी। प्यारे अनु, माँ ने फ़ोन पर बताया कि आजकल तुम रात-रात भर जागकर पढ़ते हो और बोर्ड की परीक्षा के नाम से ही घबरा जाते हो।",
+          "en": "Pune, 2 February. Dear Anu, Ma told me on the phone that these days you stay up all night studying, and that the very mention of the board exams makes you panic."
+        },
+        {
+          "word": "sister",
+          "hi": "तुम्हारी उम्र में मैं भी ऐसी ही थी। परीक्षा से एक रात पहले मुझे इतना डर लगा था कि जो याद था, वह भी भूल गई। इसलिए आज तुम्हें वे बातें लिख रही हूँ, जो मैंने देर से सीखीं।",
+          "en": "At your age I was just the same. The night before one exam I was so afraid that I forgot even what I knew. So today I am writing to you the things I learned too late."
+        },
+        {
+          "word": "boy",
+          "hi": "पर पहले एक बात मान लो: थोड़ा डर लगना बुरा नहीं है। थोड़ा डर हमें ध्यान से तैयारी करवाता है। बस उसे इतना मत बढ़ने दो कि वह तुम्हें चलाने लगे।",
+          "en": "But first, accept one thing: a little fear is not bad. A little fear makes us prepare carefully. Just don't let it grow so big that it starts steering you."
+        },
+        {
+          "word": "clock",
+          "hi": "पहली बात: नींद पढ़ाई की दुश्मन नहीं, दोस्त है। रात को सात-आठ घंटे सोओगे, तो दिमाग़ पढ़ी हुई बातें सँभालकर रख पाएगा।",
+          "en": "First: sleep is not the enemy of studying, it is its friend. Sleep seven or eight hours at night, and your brain can keep what you have learned safe."
+        },
+        {
+          "word": "book",
+          "hi": "दूसरी बात: एक साथ सब कुछ पढ़ने की कोशिश मत करो। रोज़ थोड़ा-थोड़ा दोहराओ, और बीच-बीच में ख़ुद से सवाल पूछो। बिना देखे लिख पाओ, तभी समझना कि याद हुआ है।",
+          "en": "Second: don't try to study everything at once. Revise a little every day, and keep testing yourself. Only when you can write it without looking can you be sure you have learned it."
+        },
+        {
+          "word": "heart",
+          "hi": "तीसरी बात: जब डर लगे, तो चार गिनने तक साँस अंदर लो, चार तक रोको, फिर धीरे-धीरे छोड़ो। दो-तीन बार ऐसा करने से मन शांत हो जाता है।",
+          "en": "Third: when you feel afraid, breathe in while you count to four, hold it for four, then let it out slowly. Doing this two or three times calms the mind."
+        },
+        {
+          "word": "ball",
+          "hi": "चौथी बात: शाम को आधा घंटा बाहर ज़रूर खेलो या टहलो। पापा के साथ छत पर बैडमिंटन खेलना मुझे आज भी याद है।",
+          "en": "Fourth: do play or take a walk outside for half an hour every evening. I still remember playing badminton with Papa on the roof."
+        },
+        {
+          "word": "fruit",
+          "hi": "पाँचवीं बात: खाना समय पर खाओ और पानी पीते रहो। ख़ाली पेट और सूखा गला दिमाग़ को भी थका देते हैं।",
+          "en": "Fifth: eat on time and keep drinking water. An empty stomach and a dry throat tire out the brain too."
+        },
+        {
+          "word": "school",
+          "hi": "छठी बात: परीक्षा वाले दिन पर्चा मिलते ही पहले पूरा पढ़ना। जो सवाल अच्छे से आते हों, उन्हें पहले करना। कहीं अटको, तो आगे बढ़ जाना और बाद में लौटना।",
+          "en": "Sixth: on exam day, read the whole paper first. Do the questions you know well first. If you get stuck, move on and come back later."
+        },
+        {
+          "word": "pen",
+          "hi": "और आख़िरी बात: परीक्षा तुम्हें जाँचने के लिए है, तुम्हारी क़ीमत तय करने के लिए नहीं। नंबर जो भी आएँ, तुम हमारे वही प्यारे अनु रहोगे।",
+          "en": "And last: exams are there to check what you know, not to decide what you are worth. Whatever marks you get, you will always be our dear Anu."
+        },
+        {
+          "word": "star",
+          "hi": "मुझे पता है, तुम बहुत मेहनत कर रहे हो। मुझे तुम पर गर्व है, नंबरों की वजह से नहीं, तुम्हारी लगन की वजह से।",
+          "en": "I know how hard you are working. I am proud of you, not because of marks, but because of your dedication."
+        },
+        {
+          "word": "laddoo",
+          "hi": "होली पर घर आ रही हूँ। तब तक माँ के हाथ के लड्डू मेरे हिस्से के भी खा लेना! ढेर सारे प्यार के साथ, तुम्हारी दीदी, मेघा।",
+          "en": "I'm coming home for Holi. Until then, eat my share of Ma's laddoos too! With lots of love, your Didi, Megha."
+        }
+      ],
+      "words": [
+        { "hi": "दुश्मन", "mean": "जो नुक़सान करे, शत्रु", "en": "enemy" },
+        { "hi": "सँभालकर", "mean": "हिफ़ाज़त से", "en": "safely" },
+        { "hi": "दोहराओ", "mean": "फिर से पढ़ो या याद करो", "en": "revise" },
+        { "hi": "शांत", "mean": "जिसमें बेचैनी न हो", "en": "calm" },
+        { "hi": "टहलो", "mean": "आराम से धीरे-धीरे घूमो", "en": "take a walk" },
+        { "hi": "क़ीमत", "mean": "मूल्य, मोल", "en": "worth" }
+      ],
+      "questions": [
+        {
+          "hi": "मेघा दीदी ने यह पत्र कहाँ से लिखा?",
+          "en": "Where did Megha write this letter from?",
+          "answer": "पुणे से",
+          "options": ["पुणे से", "दिल्ली से", "जयपुर से"],
+          "text": true
+        },
+        {
+          "hi": "दीदी के अनुसार डर लगे तो क्या करना चाहिए?",
+          "en": "According to Didi, what should you do when you feel afraid?",
+          "answer": "गिनकर धीरे-धीरे साँस लेनी चाहिए",
+          "options": ["गिनकर धीरे-धीरे साँस लेनी चाहिए", "पूरी रात जागकर पढ़ना चाहिए", "खाना छोड़ देना चाहिए"],
+          "text": true
+        },
+        {
+          "hi": "दीदी के अनुसार पर्चा मिलते ही सबसे पहले क्या करना चाहिए?",
+          "en": "According to Didi, what should you do first when you get the question paper?",
+          "answer": "पूरा पर्चा पढ़ना",
+          "options": ["पूरा पर्चा पढ़ना", "सबसे कठिन सवाल करना", "घड़ी देखते रहना"],
+          "text": true
+        },
+        {
+          "hi": "दीदी के हिसाब से परीक्षा किसलिए होती है?",
+          "en": "In Didi's view, what are exams for?",
+          "answer": "जाँचने के लिए, क़ीमत तय करने के लिए नहीं",
+          "options": ["जाँचने के लिए, क़ीमत तय करने के लिए नहीं", "डराने के लिए", "सज़ा देने के लिए"],
+          "text": true
+        }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"होली पर घर आ रही हूँ। तब तक माँ के हाथ के … मेरे हिस्से के भी खा लेना! ढेर सारे प्यार के साथ, तुम्हारी दीदी, मेघा।\" (लड्डू)",
+          "en": "Say this and let your child fill the gap: \"होली पर घर आ रही हूँ। तब तक माँ के हाथ के … मेरे हिस्से के भी खा लेना! ढेर सारे प्यार के साथ, तुम्हारी दीदी, मेघा।\" (लड्डू)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"पुणे, 2 फ़रवरी। प्यारे अनु, माँ ने फ़ोन पर बताया कि आजकल तुम रात-रात भर जागकर पढ़ते हो और बोर्ड की परीक्षा के नाम से ही घबरा जाते हो।\")",
+          "en": "Ask: what happened first in the story? (\"Pune, 2 February. Dear Anu, Ma told me on the phone that these days you stay up all night studying, and that the very mention of the board exams makes you panic.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर कलम है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the pen and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "दीदी ने नींद को पढ़ाई का दोस्त क्यों कहा?", "en": "Why did Didi call sleep a friend of studying?" },
+        {
+          "type": "you",
+          "hi": "परीक्षा से पहले तुम्हें कैसा लगता है, और किस बात से मन हल्का होता है?",
+          "en": "How do you feel before exams, and what helps you feel lighter?"
+        }
+      ]
+    },
+    {
+      "id": "g8-arunima",
+      "level": "grade8",
+      "title": { "hi": "एक पैर से एवरेस्ट तक: अरुणिमा सिन्हा", "en": "To Everest on one leg: Arunima Sinha" },
+      "kind": "true",
+      "source": { "hi": "अरुणिमा सिन्हा के जीवन की सच्ची घटनाओं पर आधारित", "en": "Based on true events in the life of Arunima Sinha" },
+      "cover": "mountain",
+      "pages": [
+        {
+          "word": "ball",
+          "hi": "उत्तर प्रदेश की अरुणिमा सिन्हा वॉलीबॉल की राष्ट्रीय स्तर की खिलाड़ी थीं। खेल ही उनका सपना था।",
+          "en": "Arunima Sinha from Uttar Pradesh was a national-level volleyball player. Sport was her dream."
+        },
+        {
+          "word": "train",
+          "hi": "सन 2011 में वे एक परीक्षा देने ट्रेन से दिल्ली जा रही थीं। रात में कुछ लुटेरों ने उनका सामान छीनना चाहा।",
+          "en": "In 2011 she was travelling by train to Delhi for an exam. At night some robbers tried to snatch her belongings."
+        },
+        {
+          "word": "train",
+          "hi": "अरुणिमा ने विरोध किया, तो लुटेरों ने उन्हें चलती ट्रेन से बाहर धक्का दे दिया। वे रात भर पटरियों के पास घायल पड़ी रहीं।",
+          "en": "When Arunima resisted, the robbers pushed her out of the moving train. She lay injured beside the tracks all night."
+        },
+        {
+          "word": "place-hospital",
+          "hi": "सुबह गाँव वालों ने उन्हें देखा और अस्पताल पहुँचाया। जान तो बच गई, पर डॉक्टरों को उनका बायाँ पैर घुटने के नीचे से काटना पड़ा।",
+          "en": "In the morning, villagers found her and took her to hospital. Her life was saved, but the doctors had to amputate her left leg below the knee."
+        },
+        {
+          "word": "girl",
+          "hi": "अस्पताल के बिस्तर पर लोग उन पर तरस खाते। पर अरुणिमा ने तय कर लिया: मैं दुनिया की सबसे ऊँची चोटी, एवरेस्ट, पर चढ़ूँगी।",
+          "en": "As she lay in the hospital bed, people pitied her. But Arunima made up her mind: I will climb the highest peak in the world, Everest."
+        },
+        {
+          "word": "mountain",
+          "hi": "कृत्रिम पैर लगवाकर वे बछेंद्री पाल से मिलीं, जो एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला हैं। बछेंद्री पाल ने उन्हें चढ़ाई की कड़ी ट्रेनिंग दी।",
+          "en": "With an artificial leg fitted, she met Bachendri Pal, the first Indian woman to climb Everest. Bachendri Pal gave her tough training in climbing."
+        },
+        {
+          "word": "snowflake",
+          "hi": "अरुणिमा ने बर्फ़ पर चलना, रस्सी के सहारे चढ़ना और ऊँचाई की कड़ाके की ठंड झेलना सीखा।",
+          "en": "Arunima learned to walk on ice, to climb with ropes and to bear the bitter cold of high places."
+        },
+        {
+          "word": "mountain",
+          "hi": "ट्रेनिंग आसान नहीं थी। नए पैर में दर्द होता और घाव बन जाते, पर अरुणिमा हर दिन पहले से थोड़ा ज़्यादा चढ़तीं।",
+          "en": "The training was not easy. The new leg hurt and gave her sores, but every day Arunima climbed a little further than the day before."
+        },
+        {
+          "word": "mountain",
+          "hi": "एवरेस्ट के पास हवा इतनी पतली होती है कि हर क़दम पर साँस फूल जाती है। कई बार लगा कि अब और नहीं हो पाएगा, पर वे रुकीं नहीं।",
+          "en": "Near the top of Everest the air is so thin that every step leaves you gasping. Many times it felt impossible to go on, but she did not stop."
+        },
+        {
+          "word": "flag",
+          "hi": "21 मई 2013 को अरुणिमा एवरेस्ट की चोटी पर पहुँच गईं। वे ऐसा करने वाली दुनिया की पहली महिला बनीं, जिनका एक पैर कृत्रिम है।",
+          "en": "On 21 May 2013, Arunima reached the top of Everest. She became the first woman in the world with an artificial leg to do so."
+        },
+        {
+          "word": "medal",
+          "hi": "सन 2015 में भारत सरकार ने उन्हें पद्मश्री से सम्मानित किया।",
+          "en": "In 2015 the Government of India honoured her with the Padma Shri."
+        },
+        {
+          "word": "star",
+          "hi": "बाद में उन्होंने दुनिया के कई और ऊँचे पहाड़ भी चढ़े। उनकी कहानी बताती है कि असली ताक़त मन की होती है।",
+          "en": "Later she climbed many more of the world’s high mountains. Her story shows that real strength lies in the mind."
+        }
+      ],
+      "words": [
+        { "hi": "राष्ट्रीय", "mean": "पूरे देश के स्तर का", "en": "national" },
+        { "hi": "विरोध", "mean": "किसी बात के ख़िलाफ़ खड़ा होना", "en": "resistance" },
+        { "hi": "पटरियों", "mean": "लोहे की वे पट्टियाँ, जिन पर ट्रेन चलती है", "en": "railway tracks" },
+        { "hi": "कृत्रिम", "mean": "बनाया हुआ, जो कुदरती न हो", "en": "artificial" },
+        { "hi": "चोटी", "mean": "पहाड़ का सबसे ऊँचा हिस्सा", "en": "peak" },
+        { "hi": "घाव", "mean": "चोट से बना ज़ख़्म", "en": "sore, wound" },
+        { "hi": "सम्मानित", "mean": "जिसे इज़्ज़त दी गई हो", "en": "honoured" }
+      ],
+      "questions": [
+        { "hi": "अरुणिमा कौन-सा खेल खेलती थीं?", "en": "Which sport did Arunima play?", "answer": "वॉलीबॉल", "options": ["वॉलीबॉल", "क्रिकेट", "हॉकी"], "text": true },
+        {
+          "hi": "घायल अरुणिमा को अस्पताल किसने पहुँचाया?",
+          "en": "Who took the injured Arunima to hospital?",
+          "answer": "गाँव वालों ने",
+          "options": ["गाँव वालों ने", "लुटेरों ने", "ट्रेन के ड्राइवर ने"],
+          "text": true
+        },
+        {
+          "hi": "अरुणिमा को चढ़ाई की ट्रेनिंग किसने दी?",
+          "en": "Who trained Arunima in climbing?",
+          "answer": "बछेंद्री पाल ने",
+          "options": ["बछेंद्री पाल ने", "कल्पना चावला ने", "मिल्खा सिंह ने"],
+          "text": true
+        },
+        {
+          "hi": "अरुणिमा एवरेस्ट की चोटी पर कब पहुँचीं?",
+          "en": "When did Arunima reach the top of Everest?",
+          "answer": "21 मई 2013 को",
+          "options": ["21 मई 2013 को", "15 अगस्त 1947 को", "1 जनवरी 2000 को"],
+          "text": true
+        }
+      ],
+      "talk": [
+        {
+          "type": "complete",
+          "hi": "यह बोलिए, बच्चा ख़ाली जगह भरे: \"… के बिस्तर पर लोग उन पर तरस खाते। पर अरुणिमा ने तय कर लिया: मैं दुनिया की सबसे ऊँची चोटी, एवरेस्ट, पर चढ़ूँगी।\" (अस्पताल)",
+          "en": "Say this and let your child fill the gap: \"… के बिस्तर पर लोग उन पर तरस खाते। पर अरुणिमा ने तय कर लिया: मैं दुनिया की सबसे ऊँची चोटी, एवरेस्ट, पर चढ़ूँगी।\" (अस्पताल)"
+        },
+        {
+          "type": "recall",
+          "hi": "पूछिए: कहानी में सबसे पहले क्या हुआ था? (\"उत्तर प्रदेश की अरुणिमा सिन्हा वॉलीबॉल की राष्ट्रीय स्तर की खिलाड़ी थीं। खेल ही उनका सपना था।\")",
+          "en": "Ask: what happened first in the story? (\"Arunima Sinha from Uttar Pradesh was a national-level volleyball player. Sport was her dream.\")"
+        },
+        {
+          "type": "open",
+          "hi": "जिस पन्ने पर पदक है, उसे खोलिए और पूछिए: यहाँ क्या हो रहा है?",
+          "en": "Go back to the page with the medal and ask: what is happening here?"
+        },
+        { "type": "why", "hi": "लोगों के तरस खाने पर भी अरुणिमा ने इतना बड़ा सपना क्यों देखा?", "en": "Why did Arunima dream so big even when people pitied her?" },
+        {
+          "type": "you",
+          "hi": "कोई ऐसा लक्ष्य बताओ, जिसके लिए हर दिन थोड़ी-थोड़ी मेहनत करना तुम्हें मंज़ूर हो।",
+          "en": "Name a goal you would be happy to work towards a little every day."
+        }
+      ]
     }
   ],
   "levels": [
@@ -19191,6 +21130,17 @@
               "title": { "hi": "चंदा सोया, तारे सोए", "en": "The moon sleeps, the stars sleep (a lullaby)" },
               "config": { "story": "r-lori" }
             }
+          ]
+        },
+        {
+          "id": "t-nayi",
+          "title": { "hi": "नई छोटी कहानियाँ", "en": "New little stories" },
+          "skill": "Listening · Stories",
+          "icon": "balloon",
+          "lessons": [
+            { "id": "t-nayi-1", "game": "story", "icon": "balloon", "title": { "hi": "लाल गुब्बारा", "en": "The red balloon" }, "config": { "story": "t-lal-gubbara" } },
+            { "id": "t-nayi-2", "game": "story", "icon": "frog", "title": { "hi": "मेंढक कूदा", "en": "Jump, frog!" }, "config": { "story": "t-mendhak" } },
+            { "id": "t-nayi-3", "game": "story", "icon": "ball", "title": { "hi": "गेंद कहाँ गई?", "en": "Where did the ball go?" }, "config": { "story": "t-gend" } }
           ]
         }
       ],
@@ -20047,6 +21997,29 @@
           "skill": "Vocabulary",
           "icon": "train",
           "lessons": [{ "id": "k-din-1", "game": "samay", "icon": "train", "title": { "hi": "हफ़्ते की रेल", "en": "The week train" }, "config": { "rounds": 5, "modes": ["days"] } }]
+        },
+        {
+          "id": "k-nayi",
+          "title": { "hi": "नई कहानियाँ", "en": "New stories" },
+          "skill": "Listening · Stories",
+          "icon": "cloud",
+          "lessons": [
+            { "id": "k-nayi-1", "game": "story", "icon": "cloud", "title": { "hi": "छोटा बादल", "en": "The little cloud" }, "config": { "story": "k5-chhota-badal" } },
+            {
+              "id": "k-nayi-2",
+              "game": "story",
+              "icon": "tiger",
+              "title": { "hi": "बाघ का दाँत", "en": "The tiger's toothache" },
+              "config": { "story": "k5-bagh-daant" }
+            },
+            {
+              "id": "k-nayi-3",
+              "game": "story",
+              "icon": "cake",
+              "title": { "hi": "भालू का जन्मदिन", "en": "Bear's birthday" },
+              "config": { "story": "k5-bhalu-janmdin" }
+            }
+          ]
         }
       ],
       "tags": ["letters", "phonics", "reading"]
@@ -20969,6 +22942,35 @@
               "icon": "pongalpot",
               "title": { "hi": "पोंगल का मीठा भात", "en": "Pongal's sweet rice" },
               "config": { "story": "fest-pongal" }
+            }
+          ]
+        },
+        {
+          "id": "g1-nayi",
+          "title": { "hi": "नई कहानियाँ", "en": "New stories" },
+          "skill": "Listening · Stories",
+          "icon": "bicycle",
+          "lessons": [
+            {
+              "id": "g1-nayi-1",
+              "game": "story",
+              "icon": "bicycle",
+              "title": { "hi": "मीना की साइकिल", "en": "Meena's bicycle" },
+              "config": { "story": "g1-meena-cycle" }
+            },
+            {
+              "id": "g1-nayi-2",
+              "game": "story",
+              "icon": "umbrella",
+              "title": { "hi": "हाथी का छाता", "en": "Elephant's umbrella" },
+              "config": { "story": "g1-hathi-chhata" }
+            },
+            {
+              "id": "g1-nayi-3",
+              "game": "story",
+              "icon": "squirrel",
+              "title": { "hi": "गिलहरी की मूँगफली", "en": "Squirrel's peanuts" },
+              "config": { "story": "g1-gilhari-moongfali" }
             }
           ]
         }
@@ -22196,6 +24198,35 @@
               "config": { "story": "info-shahad" }
             }
           ]
+        },
+        {
+          "id": "g2-nayi",
+          "title": { "hi": "नई कहानियाँ", "en": "New stories" },
+          "skill": "Listening · Stories",
+          "icon": "fox",
+          "lessons": [
+            {
+              "id": "g2-nayi-1",
+              "game": "story",
+              "icon": "fox",
+              "title": { "hi": "लोमड़ी और बगुला", "en": "The fox and the heron" },
+              "config": { "story": "g2-lomdi-bagula" }
+            },
+            {
+              "id": "g2-nayi-2",
+              "game": "story",
+              "icon": "bear",
+              "title": { "hi": "दो दोस्त और भालू", "en": "Two friends and a bear" },
+              "config": { "story": "g2-do-dost-bhalu" }
+            },
+            {
+              "id": "g2-nayi-3",
+              "game": "story",
+              "icon": "ant",
+              "title": { "hi": "चींटियाँ मिलकर काम करती हैं", "en": "How ants work together" },
+              "config": { "story": "g2-cheenti-kaam" }
+            }
+          ]
         }
       ],
       "helpers": { "vendor": "squirrel" }
@@ -22832,6 +24863,35 @@
               "config": { "story": "info-chitthi" }
             },
             { "id": "g3-jaano-2", "game": "story", "icon": "earth", "title": { "hi": "दिन और रात", "en": "Day and night" }, "config": { "story": "info-din-raat" } }
+          ]
+        },
+        {
+          "id": "g3-nayi",
+          "title": { "hi": "नई कहानियाँ", "en": "New stories" },
+          "skill": "Reading · Stories",
+          "icon": "bird",
+          "lessons": [
+            {
+              "id": "g3-nayi-1",
+              "game": "story",
+              "icon": "bird",
+              "title": { "hi": "चिड़िया और समुद्र", "en": "The little bird and the sea" },
+              "config": { "story": "g3-chidiya-samudra" }
+            },
+            {
+              "id": "g3-nayi-2",
+              "game": "story",
+              "icon": "bicycle",
+              "title": { "hi": "दादाजी की पुरानी साइकिल", "en": "Grandpa's old bicycle" },
+              "config": { "story": "g3-purani-cycle" }
+            },
+            {
+              "id": "g3-nayi-3",
+              "game": "story",
+              "icon": "sea",
+              "title": { "hi": "समुद्र का पानी खारा क्यों है?", "en": "Why is the sea salty?" },
+              "config": { "story": "g3-samudra-khara" }
+            }
           ]
         }
       ]
@@ -23514,6 +25574,35 @@
               "icon": "track",
               "title": { "hi": "ट्रेन पटरी पर कैसे टिकी रहती है?", "en": "How does a train stay on its track?" },
               "config": { "story": "info-rail" }
+            }
+          ]
+        },
+        {
+          "id": "g4-nayi",
+          "title": { "hi": "नई कहानियाँ", "en": "New stories" },
+          "skill": "Reading · Stories",
+          "icon": "well",
+          "lessons": [
+            {
+              "id": "g4-nayi-1",
+              "game": "story",
+              "icon": "well",
+              "title": { "hi": "कुएँ की शादी", "en": "The well's wedding" },
+              "config": { "story": "g4-kuen-ki-shaadi" }
+            },
+            {
+              "id": "g4-nayi-2",
+              "game": "story",
+              "icon": "tree",
+              "title": { "hi": "पेड़ों से लिपटी औरतें: गौरा देवी", "en": "Hugging the trees: Gaura Devi" },
+              "config": { "story": "g4-chipko" }
+            },
+            {
+              "id": "g4-nayi-3",
+              "game": "story",
+              "icon": "roti",
+              "title": { "hi": "खेत से थाली तक: रोटी", "en": "From field to plate: a roti" },
+              "config": { "story": "g4-gehun-roti" }
             }
           ]
         }
@@ -24332,6 +26421,29 @@
               "config": { "story": "g7-diary" }
             }
           ]
+        },
+        {
+          "id": "g7-gadya-3",
+          "title": { "hi": "कमाई, सफ़र और बाढ़", "en": "Earnings, a journey and a flood" },
+          "skill": "Reading · Stories",
+          "icon": "tea",
+          "lessons": [
+            { "id": "g7-gadya-3-1", "game": "story", "icon": "tea", "title": { "hi": "पहली कमाई", "en": "First earnings" }, "config": { "story": "g7-pehli-kamai" } },
+            {
+              "id": "g7-gadya-3-2",
+              "game": "story",
+              "icon": "train",
+              "title": { "hi": "रेल की खिड़की से", "en": "From the train window" },
+              "config": { "story": "g7-rail-khidki" }
+            },
+            {
+              "id": "g7-gadya-3-3",
+              "game": "story",
+              "icon": "books",
+              "title": { "hi": "बाढ़ के बाद", "en": "After the flood" },
+              "config": { "story": "g7-baadh-ke-baad" }
+            }
+          ]
         }
       ]
     },
@@ -24534,6 +26646,35 @@
               "icon": "newspaper",
               "title": { "hi": "ख़बर: बच्चों ने लौटाई तालाब की रौनक़", "en": "News: children bring the pond back to life" },
               "config": { "story": "g8-khabar" }
+            }
+          ]
+        },
+        {
+          "id": "g8-gadya-3",
+          "title": { "hi": "नाटक, पत्र और सच्ची कहानी", "en": "A play, a letter and a true story" },
+          "skill": "Reading · Stories",
+          "icon": "crown",
+          "lessons": [
+            {
+              "id": "g8-gadya-3-1",
+              "game": "story",
+              "icon": "crown",
+              "title": { "hi": "अंधेर नगरी चौपट राजा", "en": "The city of darkness and its foolish king" },
+              "config": { "story": "g8-andher-nagri" }
+            },
+            {
+              "id": "g8-gadya-3-2",
+              "game": "story",
+              "icon": "envelope",
+              "title": { "hi": "परीक्षा से पहले: दीदी का पत्र", "en": "Before the exams: a letter from Didi" },
+              "config": { "story": "g8-pariksha-patra" }
+            },
+            {
+              "id": "g8-gadya-3-3",
+              "game": "story",
+              "icon": "mountain",
+              "title": { "hi": "एक पैर से एवरेस्ट तक: अरुणिमा सिन्हा", "en": "To Everest on one leg: Arunima Sinha" },
+              "config": { "story": "g8-arunima" }
             }
           ]
         }

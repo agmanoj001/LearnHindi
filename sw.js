@@ -1,5 +1,5 @@
 // Offline support: cache the app shell, then serve from cache and refresh in the background.
-const VERSION = 'kkm-v35';
+const VERSION = 'kkm-v36';
 // the story voice pack is saved by the page (Grown-ups › Story voices, js/voicepack.js) into its own caches
 // (kkm-voices-2; kkm-voices for recordings saved the old way), kept across versions
 const isVoices = (name) => name.startsWith('kkm-voices');
