@@ -7374,6 +7374,15 @@ body:has(.game-grammar) .caption-bar,
   max-width: 92vw;
 }
 
+/* ---- a long page on a small phone (Grades 7–8 prose on a 360 × 640 screen): the stage scrolls, so the
+   last lines and the Next button can always be reached (js/games/story.js keeps the word being read in sight) ---- */
+.game-story .stage {
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-bottom: 8px;
+}
+
 /* ---- stories on a phone held sideways: the page and its button sit side by side, so both fit ---- */
 @media (max-height: 520px) and (orientation: landscape) {
   .game-story .stage {

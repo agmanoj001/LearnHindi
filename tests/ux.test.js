@@ -562,6 +562,15 @@ test('the caption bar stays hidden when the screen already shows the words, and 
   assert.match(readFileSync(new URL('../js/app.js', import.meta.url), 'utf8'), /shownOnScreen\(e\.detail\.text, screen\.innerText\)/);
 });
 
+test('a long story page on a small phone scrolls, follows the reading and brings the Next button into sight', () => {
+  const css = readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
+  const story = readFileSync(new URL('../js/games/story.js', import.meta.url), 'utf8');
+  assert.match(css, /\.game-story \.stage \{\s*overflow-x: hidden;\s*overflow-y: auto;/);
+  assert.match(story, /if \(w\) keepInView\(w\.btn\)/, 'the word being read stays in sight');
+  assert.match(story, /next\.classList\.add\('ready'\);\s*keepInView\(next\)/, 'then the Next button');
+  assert.match(story, /new MutationObserver\(\(\) => \(ctx\.stage\.scrollTop = 0\)\)/, 'each new page starts at its top');
+});
+
 test("the week's trail marks today with its own class, not the today's-path card's", () => {
   const css = readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
   const screens = readFileSync(new URL('../js/screens.js', import.meta.url), 'utf8');

@@ -28,6 +28,8 @@ export default {
     const langs = story.lang === 'en' ? ['en'] : ctx.langs;
     const total = story.pages.length + story.questions.length;
     ctx.setProgress(0, total);
+    // a long page on a small phone scrolls (styles.css): each new page, card or question starts at its top
+    new MutationObserver(() => (ctx.stage.scrollTop = 0)).observe(ctx.stage, { childList: true });
     const lines = (text) => langs.map((l) => ({ text: text[l], lang: l }));
     const pageSegs = (page, n) => langs.flatMap((l, i) => [...(i ? [{ pause: 200 }] : []), { text: page[l], lang: l, clipKey: `story-${story.id}-${n}_${l}` }]);
 
@@ -175,6 +177,7 @@ export default {
         stopHighlight();
         card.classList.remove('reading');
         next.classList.add('ready');
+        keepInView(next);
       };
       ctx.setRepeat(read);
       // reading it themselves: the page waits quietly; the speaker button reads it if they want help
@@ -274,6 +277,18 @@ export default {
 };
 
 // Swipe a page to the left to turn it, like a book (a tap on a word still works).
+// A long page on a small phone (Grades 7–8 prose on a 360 × 640 screen) is taller than the stage, so the
+// stage scrolls. While the page is read, the word being read stays in sight, a third of the way up from
+// the bottom (clear of the guide in the corner); when the reading ends, so does the Next button.
+function keepInView(node) {
+  const box = node?.closest('.stage');
+  if (!box || box.scrollHeight <= box.clientHeight + 1) return;
+  const r = node.getBoundingClientRect();
+  const b = box.getBoundingClientRect();
+  const dy = r.bottom > b.bottom - 12 ? r.bottom - b.bottom + b.height / 3 : r.top < b.top + 12 ? r.top - b.top - 24 : 0;
+  if (dy) box.scrollBy({ top: dy, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+
 function swipeToTurn(card, next) {
   let x0 = null;
   let y0 = 0;
@@ -338,6 +353,7 @@ function readAlong(lineEls, page, langs, rate, onLight = null) {
   let exact = false;
   const light = (w) => {
     for (const l of lines) for (const x of l.words) x.btn.classList.toggle('now', x === w);
+    if (w) keepInView(w.btn);
     onLight?.(w);
   };
   // without timing from the voice: an estimate per word
