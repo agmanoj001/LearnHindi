@@ -332,7 +332,7 @@ export function hub(api) {
                 missionCard(api),
                 // Grades 7–8: the riddle and idiom of the day, comics to make, quiz duels (roadmap 7.16)
                 cornerButton(api),
-                el('button', { class: 'together-btn', 'aria-label': 'Play together', onclick: () => (api.sfx.pop(), api.go('together')) }, [el('span', { class: 'together-icon', 'aria-hidden': 'true', text: '👫' }), el('span', {}, said(api, { hi: 'साथ खेलो', en: 'Play together' }, 'hi', 'b'))]),
+                el('button', { class: 'together-btn', 'aria-label': 'Play together', onclick: () => (api.sfx.pop(), api.go('together')) }, [el('span', { class: 'together-icon', 'aria-hidden': 'true', text: '👫' }), el('span', { class: 'side-text' }, said(api, { hi: 'साथ खेलो', en: 'Play together' }, 'hi', 'b'))]),
               ]),
             ]),
         filter ? null : voiceTip,
@@ -759,7 +759,7 @@ function prizesButton(api) {
   const n = unlockedRewards(totalStars(api.state.progress)).length;
   return el('button', { class: 'prizes-btn', 'aria-label': 'My prizes', onclick: () => (api.sfx.pop(), api.go('rewards')) }, [
     el('span', { class: 'prizes-icon', 'aria-hidden': 'true', text: '🎁' }),
-    el('span', {}, said(api, { hi: 'मेरे इनाम', en: 'My prizes' }, 'hi', 'b')),
+    el('span', { class: 'side-text' }, said(api, { hi: 'मेरे इनाम', en: 'My prizes' }, 'hi', 'b')),
     el('small', { class: 'prizes-count', text: `${n}/${REWARDS.length}` }),
   ]);
 }
@@ -1420,7 +1420,7 @@ export function weekTrail(api, now = Date.now()) {
     'div',
     { class: 'week-trail', role: 'img', 'aria-label': `This week: ${weekDays(now).filter((d) => trail[d]).length} of 7 days done` },
     weekDays(now).map((d, i) =>
-      el('span', { class: `trail-day${trail[d] ? ' got' : ''}${d === today ? ' today' : ''}${d > today ? ' later' : ''}`, 'data-day': d }, [
+      el('span', { class: `trail-day${trail[d] ? ' got' : ''}${d === today ? ' is-today' : ''}${d > today ? ' later' : ''}`, 'data-day': d }, [
         el('span', { class: 'trail-sticker', html: trail[d] && api.word(trail[d]) ? pictureForWord(api.word(trail[d])) : '' }),
         el('small', { lang: langMode(api) === 'en' ? 'en' : 'hi', text: one(api, WEEKDAY[i]) }),
       ]),

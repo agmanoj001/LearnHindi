@@ -48,7 +48,7 @@ Thinking of rebuilding it in an app builder? [docs/PLATFORM-EVALUATION.md](docs/
 
 | Grade | World | Guide | Subject | Tags | What it teaches |
 | --- | --- | --- | --- | --- | --- |
-| Toddler (2–3) | **Animal Farm** · पशु फ़ार्म | Kuku the chick | Hindi | Listening, Vocabulary, Counting | Animals and their sounds, colours, shapes, big and small, गिनती to 10, vehicles, 18 tiny moving stories (12 about the child's own day), four little songs |
+| Toddler (2–3) | **Animal Farm** · पशु फ़ार्म | Kuku the chick | Hindi | Listening, Vocabulary, Counting | Animals and their sounds, colours, shapes, big and small, गिनती to 10, vehicles, 21 tiny moving stories (12 about the child's own day), four little songs |
 | Kindergarten (3–6) | **Vehicle Town** · गाड़ी नगर | Gappu the elephant | Hindi | Letters, Phonics, Reading | Hearing sounds, स्वर and व्यंजन, tracing, the alphabet train, two- and three-letter words, गिनती to 20 with Devanagari digits and ज़्यादा / कम / बराबर, eight counting stories, rhymes and eight play rhymes (अक्कड़ बक्कड़, पोशम पा …), and first stories (Hanuman, Krishna, Ganesh, folk tales) |
 | Kindergarten | **Buzz's Letter Garden** | Buzz the bee | English | English, Phonics, Letters | Letters big and small, first and last sounds, rhyming, clapping syllables, reading CVC words, short vowels, sight words |
 | Kindergarten | **Pip's Number Igloo** | Pip the penguin | Math (English) | Math, Counting, Shapes | Counting, numbers to 100, comparing, adding and taking away, making 10, teen numbers, shapes, positions, measuring |
@@ -60,7 +60,7 @@ Thinking of rebuilding it in an app builder? [docs/PLATFORM-EVALUATION.md](docs/
 | Grade 4 | **Jugnu's Number Observatory** | Jugnu the firefly | Math (English) | Math, Counting, Shapes | Numbers to a million, lakh and crore, long division, factors, equal fractions, decimals, conversions, angles, symmetry |
 | Grade 2 (7–8) | **Dino Valley** · डायनो घाटी | Dumdum the dinosaur | Hindi | Phonics, Reading, Spelling | Half letters, the shapes of र, ि and ी, ड and ड़, home words, all the matras, गिनती 51 to 100 |
 | Grade 2 | **Desert Fair** · रेगिस्तान का मेला | Ooty the camel | Hindi | Grammar, Writing, Vocabulary | Action words, living and non-living, opposites, one and many, । and ?, times of day and seasons, sentences |
-| Grade 2 | **Bholu's Story Forest** · भोलू का कहानी वन | Bholu the bear | Hindi | Stories, Poems, Listening | A lesson for each of the 8 Grade 2 stories, two poems, rhymes |
+| Grade 2 | **Bholu's Story Forest** · भोलू का कहानी वन | Bholu the bear | Hindi | Stories, Poems, Listening | A lesson for each Grade 2 story, two poems, rhymes |
 | Grade 3 (8–9) | **Space Trip** · अंतरिक्ष यात्रा | Zoomi the robot | Hindi | Grammar, Vocabulary | लिंग, वचन, विलोम, नाम and काम, पर्यायवाची, punctuation, space words |
 | Grade 3 | **Mitthu's Folktale Palace** · मिट्ठू का कथा महल | Mitthu the parrot | Hindi | Stories, Poems | A lesson for each Panchatantra and folk tale, two poems, "which story teaches this?" |
 | Grade 3 | **Gauri's Village** · गौरी का गाँव | Gauri the calf | Hindi | Reading, Writing, Spelling | Village words, spelling, building words, completing sentences, building sentences |

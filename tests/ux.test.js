@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { deviceKind, VOICE_SETUP, readable, contrastWithWhite, normalizeSettings, normalizeProgress, COMBO_MILESTONES, comboText, isKeyToken } from '../js/logic.js';
+import { deviceKind, VOICE_SETUP, readable, contrastWithWhite, normalizeSettings, normalizeProgress, COMBO_MILESTONES, comboText, isKeyToken, shownOnScreen } from '../js/logic.js';
 import { makeBackup, readBackup, BACKUP_APP } from '../js/storage.js';
 import { pictureExists } from '../js/art.js';
 import { worldLessons } from '../js/curriculum.js';
@@ -551,6 +551,31 @@ test('the captions that read badly are fixed', () => {
   assert.match(p.unitDone.hi, /भाग/, 'a unit is a भाग, as on the map');
   assert.ok(!/female/i.test(p.femaleOf.en));
   for (const [k, v] of Object.entries(p)) for (const l of ['hi', 'en']) if (v[l]) assert.ok(!/\bthat says\b/.test(v[l]), `${k}.${l}`);
+});
+
+test('the caption bar stays hidden when the screen already shows the words, and shows for anything else', () => {
+  const page = 'हवा आई, सर्र-सर्र!\nHere comes the  wind,\nwhoosh!';
+  assert.ok(shownOnScreen('Here comes the wind, whoosh!', page), 'spaces, line breaks and punctuation are not compared');
+  assert.ok(shownOnScreen('हवा आई सर्र सर्र', page), 'Hindi with its matras');
+  assert.ok(!shownOnScreen("Hello! Let's be friends.", page), "the guide's chatter isn't on the page, so it gets a caption");
+  assert.ok(!shownOnScreen('', page) && !shownOnScreen('!', page), 'an empty line never hides the bar');
+  assert.match(readFileSync(new URL('../js/app.js', import.meta.url), 'utf8'), /shownOnScreen\(e\.detail\.text, screen\.innerText\)/);
+});
+
+test('a long story page on a small phone scrolls, follows the reading and brings the Next button into sight', () => {
+  const css = readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
+  const story = readFileSync(new URL('../js/games/story.js', import.meta.url), 'utf8');
+  assert.match(css, /\.game-story \.stage \{\s*overflow-x: hidden;\s*overflow-y: auto;/);
+  assert.match(story, /if \(w\) keepInView\(w\.btn\)/, 'the word being read stays in sight');
+  assert.match(story, /next\.classList\.add\('ready'\);\s*keepInView\(next\)/, 'then the Next button');
+  assert.match(story, /new MutationObserver\(\(\) => \(ctx\.stage\.scrollTop = 0\)\)/, 'each new page starts at its top');
+});
+
+test("the week's trail marks today with its own class, not the today's-path card's", () => {
+  const css = readFileSync(new URL('../styles.css', import.meta.url), 'utf8');
+  const screens = readFileSync(new URL('../js/screens.js', import.meta.url), 'utf8');
+  assert.match(screens, /d === today \? ' is-today'/);
+  assert.ok(!/\.trail-day\.today\b/.test(css));
 });
 
 test('a collection is a picture: placed stickers are saved, checked and sized by depth', () => {

@@ -1,6 +1,18 @@
 {
   "changes": [
     {
+      "version": "kkm-v36",
+      "date": "2026-12-14",
+      "hi": "हर कक्षा के लिए नई कहानियाँ",
+      "en": "New stories for every grade",
+      "items": [
+        { "hi": "हर कक्षा के लिए तीन नई कहानियाँ: छोटे बच्चों से कक्षा 4 तक नक्शे पर एक नया पड़ाव, और कक्षा 7–8 में एक नई पाठ-इकाई। हर कहानी आवाज़ में पढ़ी जाती है, और उसके बाद साथ बात करने के सवाल हैं।", "en": "Three new stories for every grade: a new stop on the map from Toddlers to Grade 4, and a new reading unit in Grades 7–8. Each one is read aloud and ends with prompts to talk about together." },
+        { "hi": "कक्षा 8 में भारतेंदु हरिश्चंद्र का नाटक 'अंधेर नगरी' कहानी के रूप में, परीक्षा से पहले एक पत्र, और अरुणिमा सिन्हा की सच्ची कहानी।", "en": "Grade 8 gets Bharatendu Harishchandra's play 'Andher Nagri' retold as a story, a letter before the exams, and Arunima Sinha's true story." },
+        { "hi": "छोटे फ़ोन पर कहानी का लंबा पन्ना अब ऊपर-नीचे खिसकता है और पढ़ते समय पढ़े जा रहे शब्द के साथ चलता है, ताकि अंग्रेज़ी पंक्ति और आगे वाला बटन हमेशा दिखें। पहले कक्षा 7–8 के कुछ पन्नों पर ये स्क्रीन के नीचे छिप जाते थे।", "en": "On a small phone, a long story page now scrolls and follows the words as they are read, so the English line and the Next button are always in reach. On some Grade 7–8 pages they used to be hidden below the screen." },
+        { "hi": "साफ़ दिखावट: जो बात पन्ने पर पहले से लिखी है, उसकी पट्टी अब नीचे से पन्ने को नहीं ढकती; होम स्क्रीन के बटन एक जैसे चौड़े हैं; और गिनती की तस्वीरें छोटे फ़ोन पर भी कार्ड के अंदर रहती हैं।", "en": "A tidier look: the caption bar no longer covers a page with words already written on it; the home screen's buttons are all the same width; and counting pictures stay inside their card on small phones." }
+      ]
+    },
+    {
       "version": "kkm-v35",
       "date": "2026-11-18",
       "hi": "कहानी की आवाज़ें ठीक हुईं",

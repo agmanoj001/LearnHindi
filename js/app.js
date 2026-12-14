@@ -17,6 +17,7 @@ import {
   voicePace,
   langRuns,
   synLine,
+  shownOnScreen,
 } from './logic.js';
 import { findLesson, lessonRecord, lessonLetters, applyLessonResult, adaptTier, addPlayTime, isoDay, worldLessons } from './curriculum.js';
 import { milestones, totalStars } from './guide.js';
@@ -197,6 +198,9 @@ function initCaptions() {
   window.addEventListener('vt-caption', (e) => {
     if (!state.settings.captions) return;
     clearTimeout(hide);
+    // the screen already shows these words (a story page, a question): don't cover it with them again
+    const screen = document.querySelector('.screen');
+    if (screen && shownOnScreen(e.detail.text, screen.innerText)) return bar.classList.remove('on');
     bar.lang = e.detail.lang === 'hi' ? 'hi' : 'en';
     bar.textContent = e.detail.text;
     bar.classList.add('on');

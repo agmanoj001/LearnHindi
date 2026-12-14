@@ -16,7 +16,7 @@ export function wordsChip(api) {
   const n = wordsKnown(api.state.progress, api.state.content).length;
   return el('button', { class: 'words-chip', 'aria-label': `Words I know: ${n}`, onclick: () => (api.sfx.pop(), api.go('words')) }, [
     el('span', { class: 'words-icon', 'aria-hidden': 'true', text: '📚' }),
-    el('span', { class: 'words-text' }, [el('b', { lang: 'hi', text: 'मेरे शब्द' }), el('small', { text: 'Words I know' })]),
+    el('span', { class: 'words-text side-text' }, [el('b', { lang: 'hi', text: 'मेरे शब्द' }), el('small', { text: 'Words I know' })]),
     el('b', { class: 'words-count', text: String(n) }),
   ]);
 }
