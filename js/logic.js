@@ -739,6 +739,15 @@ export function sentenceTokens(text) {
 // matches its glossary word once the punctuation around it is gone.
 export const glossToken = (token) => String(token).replace(/[।.!?,;:"'“”‘’()]/g, '');
 
+// Captions (the bar at the bottom) show what the app says. When the line is already written on the
+// screen (a story page, a question), the bar would only cover the page with the same words, so it stays
+// hidden: letters and numbers are compared, spaces, punctuation and case are not.
+const captionKey = (text) => String(text).toLowerCase().replace(/[^\p{L}\p{M}\p{N}]/gu, '');
+export function shownOnScreen(said, screenText) {
+  const line = captionKey(said);
+  return line.length > 0 && captionKey(screenText).includes(line);
+}
+
 // ---- Rhymes and word pairs ----
 
 export function makeRhymeRound(groups, lang, rng = Math.random, wrong = 2) {
